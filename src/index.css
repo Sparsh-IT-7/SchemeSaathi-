@@ -1,0 +1,162 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Fixed SchemeSaathi Official Citizen Portal Palette */
+  --color-primary-navy: #12365A;
+  --color-navy-deep: #0B2136;
+  --color-on-primary-navy: #FFFFFF;
+  --color-government-blue: #164470;
+  --color-on-government-blue: #FFFFFF;
+  --color-teal: #0F766E;
+  --color-teal-hover: #0B5D56;
+  --color-saffron: #F4A340;
+  --color-on-saffron: #12365A;
+  --color-chakra-blue: #12365A;
+  --color-light-background: #F4F6F8;
+  --color-dark-text: #1F2937;
+  --color-success-green: #138A55;
+  --color-on-success-green: #FFFFFF;
+  --color-border-grey: #E2E8F0;
+
+  /* Semantic Light Surface & Brand Tokens */
+  --color-primary: #12365A;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #E8F0F7;
+  --color-on-primary-container: #12365A;
+  --color-secondary: #0F766E;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #E6F4F2;
+  --color-on-secondary-container: #0B4F4A;
+  --color-accent: #F4A340;
+  --color-on-accent: #12365A;
+  --color-accent-container: #FEF3E2;
+  --color-on-accent-container: #7C4408;
+
+  --color-surface: #FFFFFF;
+  --color-on-surface: #1F2937;
+  --color-surface-subtle: #F4F6F8;
+  --color-surface-container: #F8FAFC;
+  --color-on-surface-muted: #64748B;
+  --color-on-surface-subtle: #94A3B8;
+  --color-outline: #E2E8F0;
+  --color-outline-strong: #CBD5E1;
+
+  --color-success: #138A55;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #E8F6EE;
+  --color-on-success-container: #0E633D;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+  --color-error: #B91C1C;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FEE2E2;
+  --color-on-error-container: #7F1D1D;
+
+  /* Harmonious Navy-Slate Dark Mode Tokens */
+  --color-dark-primary: #1B4B7A;
+  --color-dark-on-primary: #FFFFFF;
+  --color-dark-primary-container: #132B45;
+  --color-dark-on-primary-container: #D3E4F8;
+  --color-dark-secondary: #0F766E;
+  --color-dark-on-secondary: #FFFFFF;
+  --color-dark-secondary-text: #2DD4BF;
+  --color-dark-secondary-container: #113236;
+  --color-dark-on-secondary-container: #CCFBF1;
+  --color-dark-accent: #F4A340;
+  --color-dark-on-accent: #0B2136;
+  --color-dark-accent-container: #3D280B;
+  --color-dark-on-accent-container: #FDE7C3;
+
+  --color-dark-surface: #112233;
+  --color-dark-on-surface: #F1F5F9;
+  --color-dark-surface-subtle: #0B1622;
+  --color-dark-surface-container: #172B40;
+  --color-dark-on-surface-muted: #94A3B8;
+  --color-dark-outline: #23384E;
+  --color-dark-outline-strong: #334E6B;
+
+  --color-dark-success: #138A55;
+  --color-dark-on-success: #FFFFFF;
+  --color-dark-success-text: #34D399;
+  --color-dark-success-container: #0F2E22;
+  --color-dark-on-success-container: #D1FAE5;
+  --color-dark-warning: #F59E0B;
+  --color-dark-on-warning: #0B1622;
+  --color-dark-warning-container: #3B270A;
+  --color-dark-on-warning-container: #FEF3C7;
+  --color-dark-error: #EF4444;
+  --color-dark-on-error: #FFFFFF;
+  --color-dark-error-container: #3F1419;
+  --color-dark-on-error-container: #FECACA;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  --font-headline: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  --font-title: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  --font-label: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+}
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+    background-color: #F4F6F8;
+    color: #1F2937;
+  }
+
+  html.dark body {
+    background-color: #0B1622;
+    color: #F1F5F9;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #0F766E;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Subtle national identity hairline matching Navy / White / Green with Saffron glint */
+.ss-tricolor-hairline {
+  background: linear-gradient(90deg, #F4A340 0%, #F4A340 28%, #FFFFFF 50%, #138A55 72%, #138A55 100%);
+}
+
+/* Authoritative Navy & Clean Institutional Hero Surface */
+.ss-hero-surface {
+  background: linear-gradient(118deg, #0E2B48 0%, #12365A 56%, #0D4B54 100%);
+}
+.dark .ss-hero-surface {
+  background: linear-gradient(118deg, #091B2E 0%, #0E2A45 58%, #0B3A40 100%);
+}
+
+.ss-card-hover {
+  transition: border-color 180ms ease-out, box-shadow 180ms ease-out, transform 180ms ease-out;
+}
+.ss-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -18px rgba(18, 54, 90, 0.16);
+}
+.dark .ss-card-hover:hover {
+  box-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.55);
+}

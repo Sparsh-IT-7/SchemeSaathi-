@@ -1,0 +1,467 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In &amp; Register — SchemeSaathi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d10bc358cec6ed40===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#123B65',
+        'on-primary-navy': '#FFFFFF',
+        'government-blue': '#1769AA',
+        'on-government-blue': '#FFFFFF',
+        'saffron': '#F59A23',
+        'on-saffron': '#123B65',
+        'white': '#FFFFFF',
+        'light-background': '#F4F7FA',
+        'dark-text': '#263445',
+        'success-green': '#21865B',
+        'on-success-green': '#FFFFFF',
+        'border-grey': '#DCE3EA',
+        'primary': '#123B65',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E4FF',
+        'on-primary-container': '#001C38',
+        'secondary': '#1769AA',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E9F1FF',
+        'on-secondary-container': '#001D36',
+        'accent': '#F59A23',
+        'on-accent': '#123B65',
+        'accent-container': '#FFEEE0',
+        'on-accent-container': '#2C1700',
+        'surface': '#FFFFFF',
+        'on-surface': '#263445',
+        'surface-subtle': '#F4F7FA',
+        'surface-container': '#EDF1FA',
+        'on-surface-muted': '#515F72',
+        'outline': '#DCE3EA',
+        'outline-strong': '#B9C8DD',
+        'success': '#21865B',
+        'on-success': '#FFFFFF',
+        'success-container': '#BFFFD9',
+        'on-success-container': '#002112',
+        'warning': '#895100',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDCBC',
+        'on-warning-container': '#2C1700',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'dark-primary': '#1D4E89',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#172A46',
+        'dark-on-primary-container': '#BFDBFE',
+        'dark-secondary': '#1E64A8',
+        'dark-on-secondary': '#FFFFFF',
+        'dark-secondary-text': '#60A5FA',
+        'dark-secondary-container': '#172554',
+        'dark-on-secondary-container': '#DBEAFE',
+        'dark-accent': '#F59A23',
+        'dark-on-accent': '#0F172A',
+        'dark-accent-container': '#422006',
+        'dark-on-accent-container': '#FDE68A',
+        'dark-surface': '#0F172A',
+        'dark-on-surface': '#E2E8F0',
+        'dark-surface-subtle': '#0B1120',
+        'dark-surface-container': '#1E293B',
+        'dark-on-surface-muted': '#94A3B8',
+        'dark-outline': '#293548',
+        'dark-outline-strong': '#3E4E68',
+        'dark-success': '#15803D',
+        'dark-on-success': '#FFFFFF',
+        'dark-success-text': '#34D399',
+        'dark-success-container': '#064E3B',
+        'dark-on-success-container': '#A7F3D0',
+        'dark-warning': '#D97706',
+        'dark-on-warning': '#2A2A2A',
+        'dark-warning-container': '#451A03',
+        'dark-on-warning-container': '#FDE68A',
+        'dark-error': '#DC2626',
+        'dark-on-error': '#FFFFFF',
+        'dark-error-container': '#450A0A',
+        'dark-on-error-container': '#FECACA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    (function() {
+      try {
+        if (localStorage.getItem('schemesaathi_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', 'Noto Sans Devanagari', sans-serif; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-surface-subtle dark:bg-dark-surface-subtle text-on-surface dark:text-dark-on-surface flex flex-col transition-colors duration-state-change">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-primary dark:bg-dark-surface-container text-on-primary dark:text-dark-on-surface border-b border-secondary dark:border-dark-outline">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-2 flex items-center justify-between gap-gutter-sm">
+      <a href="../homepage/SchemeSaathiHomepage.html" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline inline-flex items-center gap-1.5">
+        <i data-lucide="arrow-left" class="w-3.5 h-3.5" aria-hidden="true"></i>
+        <span>Back to SchemeSaathi Home</span>
+      </a>
+      <div id="header-actions-bar" class="flex items-center gap-1.5 relative">
+        <button type="button" data-popup-trigger="popup-language" onclick="togglePopup(&#39;popup-language&#39;, event)" aria-label="Language options" aria-expanded="false" aria-controls="popup-language" title="Language" class="inline-flex items-center justify-center w-8 h-8 rounded border border-secondary dark:border-dark-outline bg-secondary/40 dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="languages" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <button type="button" data-popup-trigger="popup-help" onclick="togglePopup(&#39;popup-help&#39;, event)" aria-label="Sign-in help" aria-expanded="false" aria-controls="popup-help" title="Help" class="inline-flex items-center justify-center w-8 h-8 rounded border border-secondary dark:border-dark-outline bg-secondary/40 dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="help-circle" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="theme-toggle-btn" onclick="toggleThemeWithFeedback(event)" aria-label="Switch to Dark Mode" title="Toggle Dark / Light Mode" class="inline-flex items-center justify-center w-8 h-8 rounded border border-secondary dark:border-dark-outline bg-secondary/40 dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden" aria-hidden="true"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block text-accent" aria-hidden="true"></i>
+        </button>
+
+        <!-- Auth Utility Popups -->
+        <div id="popup-language" role="dialog" aria-label="Language Selector" hidden class="ss-popup fixed inset-x-3 top-14 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-64 z-50 bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-2">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Select Language</span><button type="button" onclick="closeAllPopups()" aria-label="Close" class="text-on-surface-muted dark:text-dark-on-surface-muted"><i data-lucide="x" class="w-4 h-4"></i></button></div>
+          <button type="button" onclick="selectPopupLanguage(&#39;en&#39;)" data-lang-opt="en" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container font-label text-label-md cursor-pointer"><span>English</span><i data-lucide="check" class="w-4 h-4 lang-check"></i></button>
+          <button type="button" onclick="selectPopupLanguage(&#39;hi&#39;)" data-lang-opt="hi" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-md cursor-pointer"><span>हिंदी (Hindi)</span><i data-lucide="check" class="w-4 h-4 lang-check hidden"></i></button>
+          <button type="button" onclick="selectPopupLanguage(&#39;mr&#39;)" data-lang-opt="mr" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-md cursor-pointer"><span>मराठी (Marathi)</span><i data-lucide="check" class="w-4 h-4 lang-check hidden"></i></button>
+        </div>
+        <div id="popup-help" role="dialog" aria-label="Portal Help" hidden class="ss-popup fixed inset-x-3 top-14 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 z-50 bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Sign-In Help</span><button type="button" onclick="closeAllPopups()" aria-label="Close" class="text-on-surface-muted dark:text-dark-on-surface-muted"><i data-lucide="x" class="w-4 h-4"></i></button></div>
+          <p class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Use any demo email and password to test Sign In, or click <strong>Demo Citizen Access</strong> to preview the Citizen Dashboard directly.</p>
+          <div class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline text-body-sm"><p class="font-label text-label-md text-primary dark:text-dark-on-surface">Helpline: 1800-11-XXXX</p><p class="text-on-surface-muted dark:text-dark-on-surface-muted">Mon–Sat • 9:00 AM – 6:00 PM IST</p></div>
+        </div>
+        <div id="popup-theme-toast" role="status" hidden class="ss-popup fixed inset-x-3 top-14 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-64 z-50 bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline dark:border-dark-outline rounded-md shadow-lg px-3 py-2.5 flex items-center justify-between gap-2"><span id="theme-toast-text" class="font-label text-label-md text-primary dark:text-dark-on-surface">Switched to Dark Mode</span><button type="button" onclick="closeAllPopups()" aria-label="Dismiss" class="text-on-surface-muted dark:text-dark-on-surface-muted cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button></div>
+      </div>
+    </div>
+  </div>
+  <div class="h-1 bg-accent w-full"></div>
+
+  <main class="flex-1 flex items-center justify-center p-gutter-md lg:p-gutter-xl">
+    <div class="w-full max-w-md bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-sm p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Brand Header -->
+      <div class="flex flex-col items-center text-center gap-2">
+        <svg width="44" height="44" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="42" height="42" rx="10" fill="#123B65"></rect>
+          <path d="M21 8L32 13V21C32 27.6 27.3 33.4 21 35C14.7 33.4 10 27.6 10 21V13L21 8Z" fill="#1769AA" stroke="#FFFFFF" stroke-width="1.5"></path>
+          <circle cx="21" cy="18" r="3.5" fill="#F59A23"></circle>
+          <path d="M15.5 27.5C16.8 24.8 18.7 23.5 21 23.5C23.3 23.5 25.2 24.8 26.5 27.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <h1 class="font-headline text-headline-md text-primary dark:text-dark-on-surface">SchemeSaathi Citizen Portal</h1>
+        <p class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">UI demonstration — sign in or create a citizen account</p>
+      </div>
+
+      <!-- Mode Tabs -->
+      <div class="grid grid-cols-2 gap-1 p-1 rounded bg-surface-subtle dark:bg-dark-surface-subtle border border-outline dark:border-dark-outline" role="tablist">
+        <button type="button" id="tab-login" onclick="switchAuthTab(&#39;login&#39;)" class="py-2 rounded bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface shadow-sm font-label text-label-lg cursor-pointer">Sign In</button>
+        <button type="button" id="tab-register" onclick="switchAuthTab(&#39;register&#39;)" class="py-2 rounded text-on-surface-muted dark:text-dark-on-surface-muted hover:text-primary dark:hover:text-dark-on-surface font-label text-label-lg cursor-pointer">Register</button>
+      </div>
+
+      <!-- Feedback Banner -->
+      <div id="auth-msg" hidden role="status" class="p-3 rounded text-body-sm font-label flex items-center gap-2"></div>
+
+      <!-- Login Form -->
+      <form id="form-login" onsubmit="handleLogin(event)" class="flex flex-col gap-gutter-md" novalidate>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Email Address <span class="text-error dark:text-dark-on-error-container">*</span></span>
+          <input id="login-email" type="email" required placeholder="citizen@example.in" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2.5 text-body-md text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Password <span class="text-error dark:text-dark-on-error-container">*</span></span>
+          <div class="relative flex items-center">
+            <input id="login-pass" type="password" required placeholder="Enter your password" class="w-full rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2.5 pr-10 text-body-md text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <button type="button" onclick="togglePass(&#39;login-pass&#39;)" aria-label="Show or hide password" class="absolute right-2.5 text-on-surface-muted dark:text-dark-on-surface-muted hover:text-primary dark:hover:text-dark-on-surface">
+              <i data-lucide="eye" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </div>
+        </label>
+        <div class="flex items-center justify-between text-body-sm">
+          <label class="flex items-center gap-2 cursor-pointer text-on-surface dark:text-dark-on-surface">
+            <input type="checkbox" class="rounded text-secondary">
+            <span>Remember me</span>
+          </label>
+          <button type="button" onclick="switchAuthTab(&#39;forgot&#39;)" class="text-secondary dark:text-dark-secondary-text hover:underline font-label">Forgot password?</button>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-lg cursor-pointer">Login to Citizen Dashboard</button>
+        <div class="relative flex items-center py-1">
+          <div class="flex-1 border-t border-outline dark:border-dark-outline"></div>
+          <span class="px-3 text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">OR CONTINUE WITH</span>
+          <div class="flex-1 border-t border-outline dark:border-dark-outline"></div>
+        </div>
+        <a href="../citizen-dashboard/CitizenDashboard.html" class="w-full py-2.5 rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-surface-subtle dark:hover:bg-dark-primary-container font-label text-label-lg text-center inline-flex items-center justify-center gap-2">
+          <i data-lucide="shield-check" class="w-4 h-4 text-secondary dark:text-dark-secondary-text" aria-hidden="true"></i>
+          <span>Demo Citizen Access (DigiLocker Visual)</span>
+        </a>
+      </form>
+
+      <!-- Registration Form -->
+      <form id="form-register" hidden onsubmit="handleRegister(event)" class="flex flex-col gap-gutter-md" novalidate>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Full Name <span class="text-error dark:text-dark-on-error-container">*</span></span>
+          <input id="reg-name" type="text" required placeholder="e.g., Priya Deshmukh" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2.5 text-body-md text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Email Address <span class="text-error dark:text-dark-on-error-container">*</span></span>
+          <input id="reg-email" type="email" required placeholder="priya@example.in" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2.5 text-body-md text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Password <span class="text-error dark:text-dark-on-error-container">*</span></span>
+            <input id="reg-pass" type="password" required placeholder="Min 6 chars" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2.5 text-body-md text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Confirm Password <span class="text-error dark:text-dark-on-error-container">*</span></span>
+            <input id="reg-confirm" type="password" required placeholder="Re-enter" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2.5 text-body-md text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+        </div>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Preferred Language</span>
+          <select class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2.5 text-body-md text-on-surface dark:text-dark-on-surface focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <option value="en">English</option>
+            <option value="hi">हिंदी (Hindi)</option>
+            <option value="mr">मराठी (Marathi)</option>
+          </select>
+        </label>
+        <label class="flex items-start gap-2 text-body-sm text-on-surface dark:text-dark-on-surface cursor-pointer">
+          <input id="reg-terms" type="checkbox" class="mt-1 rounded text-secondary">
+          <span>I agree to the Terms &amp; Conditions and Privacy Policy for this prototype.</span>
+        </label>
+        <button type="submit" class="w-full py-2.5 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-lg cursor-pointer">Create Account</button>
+      </form>
+
+      <!-- Forgot Password Form -->
+      <form id="form-forgot" hidden onsubmit="handleForgot(event)" class="flex flex-col gap-gutter-md" novalidate>
+        <div>
+          <h2 class="font-headline text-headline-sm text-primary dark:text-dark-on-surface">Reset Password</h2>
+          <p class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Enter your registered email to receive a password reset demonstration link.</p>
+        </div>
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Email Address <span class="text-error dark:text-dark-on-error-container">*</span></span>
+          <input id="forgot-email" type="email" required placeholder="citizen@example.in" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2.5 text-body-md text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </label>
+        <button type="submit" class="w-full py-2.5 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-lg cursor-pointer">Send Reset Link</button>
+        <button type="button" onclick="switchAuthTab(&#39;login&#39;)" class="text-center font-label text-label-md text-secondary dark:text-dark-secondary-text hover:underline">Back to Sign In</button>
+      </form>
+
+      <div class="pt-gutter-sm border-t border-outline dark:border-dark-outline flex items-center justify-between text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">
+        <a href="../admin-dashboard/AdminDashboard.html" class="hover:text-secondary dark:hover:text-dark-secondary-text">Admin Portal</a>
+        <a href="../homepage/SchemeSaathiHomepage.html" class="hover:text-secondary dark:hover:text-dark-secondary-text">Continue as Guest</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function togglePass(id) {
+      const el = document.getElementById(id);
+      el.type = el.type === 'password' ? 'text' : 'password';
+    }
+
+    function showAuthMsg(text, ok) {
+      const box = document.getElementById('auth-msg');
+      box.className = ok
+        ? 'p-3 rounded text-body-sm font-label flex items-center gap-2 bg-success-container dark:bg-dark-success-container text-on-success-container dark:text-dark-on-success-container'
+        : 'p-3 rounded text-body-sm font-label flex items-center gap-2 bg-error-container dark:bg-dark-error-container text-on-error-container dark:text-dark-on-error-container';
+      box.textContent = text;
+      box.removeAttribute('hidden');
+    }
+
+    function switchAuthTab(tab) {
+      document.getElementById('auth-msg').setAttribute('hidden', '');
+      document.getElementById('form-login').setAttribute('hidden', '');
+      document.getElementById('form-register').setAttribute('hidden', '');
+      document.getElementById('form-forgot').setAttribute('hidden', '');
+
+      const tLogin = document.getElementById('tab-login');
+      const tReg = document.getElementById('tab-register');
+      tLogin.className = 'py-2 rounded text-on-surface-muted dark:text-dark-on-surface-muted hover:text-primary dark:hover:text-dark-on-surface font-label text-label-lg cursor-pointer';
+      tReg.className = 'py-2 rounded text-on-surface-muted dark:text-dark-on-surface-muted hover:text-primary dark:hover:text-dark-on-surface font-label text-label-lg cursor-pointer';
+
+      if (tab === 'login') {
+        document.getElementById('form-login').removeAttribute('hidden');
+        tLogin.className = 'py-2 rounded bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface shadow-sm font-label text-label-lg cursor-pointer';
+      } else if (tab === 'register') {
+        document.getElementById('form-register').removeAttribute('hidden');
+        tReg.className = 'py-2 rounded bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface shadow-sm font-label text-label-lg cursor-pointer';
+      } else {
+        document.getElementById('form-forgot').removeAttribute('hidden');
+      }
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value.trim();
+      const pass = document.getElementById('login-pass').value.trim();
+      if (!email || !pass) return showAuthMsg('Please enter both email and password.', false);
+      showAuthMsg('Signed in (demo mode). Click "Demo Citizen Access" above to open your Citizen Dashboard.', true);
+    }
+
+    function handleRegister(e) {
+      e.preventDefault();
+      const name = document.getElementById('reg-name').value.trim();
+      const email = document.getElementById('reg-email').value.trim();
+      const p1 = document.getElementById('reg-pass').value;
+      const p2 = document.getElementById('reg-confirm').value;
+      const terms = document.getElementById('reg-terms').checked;
+      if (!name || !email || p1.length < 6) return showAuthMsg('Enter name, email, and password (min 6 characters).', false);
+      if (p1 !== p2) return showAuthMsg('Passwords do not match.', false);
+      if (!terms) return showAuthMsg('Please accept the Terms & Conditions.', false);
+      showAuthMsg('Demo account created! You can now sign in or open the Citizen Dashboard.', true);
+    }
+
+    function handleForgot(e) {
+      e.preventDefault();
+      const email = document.getElementById('forgot-email').value.trim();
+      if (!email) return showAuthMsg('Please enter your email address.', false);
+      showAuthMsg('Demo reset instructions prepared for ' + email + '.', true);
+    }
+
+    function updateThemeAria() {
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const isDark = document.documentElement.classList.contains('dark');
+      btn.setAttribute('aria-label', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('schemesaathi_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      updateThemeAria();
+      return isDark;
+    }
+
+    let themeToastTimer;
+    function toggleThemeWithFeedback(e) {
+      if (e) e.stopPropagation();
+      const isDark = toggleTheme();
+      closeAllPopups();
+      const toast = document.getElementById('popup-theme-toast');
+      const textEl = document.getElementById('theme-toast-text');
+      if (toast && textEl) {
+        textEl.textContent = isDark ? 'Switched to Dark Mode' : 'Switched to Light Mode';
+        toast.removeAttribute('hidden');
+        clearTimeout(themeToastTimer);
+        themeToastTimer = setTimeout(() => toast.setAttribute('hidden', ''), 2500);
+      }
+    }
+
+    function closeAllPopups() {
+      document.querySelectorAll('.ss-popup').forEach(el => el.setAttribute('hidden', ''));
+      document.querySelectorAll('[data-popup-trigger]').forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+    }
+
+    function togglePopup(id, e) {
+      if (e) e.stopPropagation();
+      const target = document.getElementById(id);
+      if (!target) return;
+      const wasHidden = target.hasAttribute('hidden');
+      closeAllPopups();
+      if (wasHidden) {
+        target.removeAttribute('hidden');
+        const trigger = document.querySelector(`[data-popup-trigger="${id}"]`);
+        if (trigger) trigger.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    function selectPopupLanguage(lang) {
+      try { localStorage.setItem('schemesaathi_lang', lang); } catch (e) {}
+      document.querySelectorAll('.lang-opt-btn').forEach(btn => {
+        const active = btn.getAttribute('data-lang-opt') === lang;
+        const check = btn.querySelector('.lang-check');
+        if (check) check.classList.toggle('hidden', !active);
+        btn.classList.toggle('bg-secondary-container', active);
+        btn.classList.toggle('dark:bg-dark-secondary-container', active);
+        btn.classList.toggle('text-secondary', active);
+        btn.classList.toggle('dark:text-dark-on-secondary-container', active);
+      });
+      closeAllPopups();
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.ss-popup') && !e.target.closest('[data-popup-trigger]')) closeAllPopups();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAllPopups();
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateThemeAria();
+      try {
+        const savedLang = localStorage.getItem('schemesaathi_lang');
+        if (savedLang) selectPopupLanguage(savedLang);
+      } catch (e) {}
+      try {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('tab') === 'register') switchAuthTab('register');
+      } catch (e) {}
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+
+
+</body></html>

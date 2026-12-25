@@ -1,0 +1,14 @@
+SCHEMESAATHI REPORT - 25 December 2026 (IN PROGRESS)
+Total records preserved: 4693
+Selected: 200   Not selected: 4493
+Verified information pages: 21 of target 200
+Verified application portals: 16
+Verified pages with an application portal: 15
+Verified pages without a confirmed application portal: 6
+Schemes confirmed offline-only: 0
+Still to research: 178
+Selected, information page needs manual review: 1
+
+"Verified" means an official government source returned by web search supports the link.
+Links were NOT clicked or tested in a browser. Website integration not done: no project ZIP received.
+The unselected pool includes 4 West Bengal tourism rows verified earlier: the scheme's validity ended 31 Dec 2025.

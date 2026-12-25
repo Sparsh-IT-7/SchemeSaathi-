@@ -1,0 +1,82 @@
+MASTER TASK: COMPLETE OFFICIAL GOVERNMENT PORTAL VERIFICATION FOR SCHEMESAATHI (ALL 4,693 SCHEMES)
+
+You are working on my existing SchemeSaathi project. I am providing:
+1. SchemeSaathi_Updated_URL_Audit_4693.csv (preferred working CSV; includes all 4,693 original scheme records plus audit columns), and/or Schemes.csv (original source CSV).
+2. The existing SchemeSaathi project/repository files.
+
+Your job is to DO THE WORK, not merely explain how I can do it. Research every scheme, update the full dataset, modify the existing website so the links work correctly, test it, and return the completed files and a clear report.
+
+NON-NEGOTIABLE REQUIREMENTS
+- Process ALL 4,693 rows. Do not stop after 10, 20, or one sample batch.
+- Do not ask me to choose schemes or provide examples. Work from the full CSV in its existing order.
+- Do not delete, merge, rename, or silently skip any scheme.
+- Preserve all original scheme fields: slug, name, description, ministry, department, state, category, beneficiary_type, benefits, eligibility_text, application_process, documents_required, apply_url, eligibility fields, and scraped_at.
+- Do not introduce Supabase. It is not connected and must not be added.
+- Never invent, guess, construct, or fabricate a URL.
+- Never use myScheme as a fallback destination. The website must not redirect users to myScheme.
+- A PDF, notification, guideline, application form, department homepage, or general directory is not automatically an online application portal.
+
+WHAT EACH SCHEME NEEDS
+For every row, research and record these separately:
+1. official_url: the best scheme-specific official government information page. It should explain or officially list the scheme. Prefer the exact responsible ministry, state department, district office, statutory authority, or official implementing agency page.
+2. application_url: the actual online application/login/registration portal for this exact scheme, but only when online applications are genuinely supported.
+3. source_url: an authoritative government/official source that supports the URL and scheme match. This may be a government notification or guideline PDF if no better information page exists.
+4. official_url_status: VERIFIED / NOT_FOUND_AFTER_RESEARCH / NEEDS_MANUAL_REVIEW.
+5. application_url_status: VERIFIED / OFFLINE_ONLY / NOT_FOUND_AFTER_RESEARCH / NEEDS_MANUAL_REVIEW.
+6. verification_note: short explanation of why the page belongs to this exact scheme and whether it is an information page, an application portal, or only a document.
+7. verified_at: date the links were checked.
+
+RESEARCH RULES
+- Search using the exact scheme name plus its state, ministry, department, and implementing agency.
+- Check the official government or implementing-agency website, not just search snippets.
+- Prefer .gov.in, .nic.in, official state-government domains, official ministry domains, and official statutory/public bodies. Some legitimate agencies may use other domains; verify their government ownership from an authoritative source before accepting them.
+- Open the candidate page and confirm the scheme name, subject, geography, and responsible department match the CSV row.
+- For application_url, confirm that the link actually opens an application, registration, beneficiary login, or scheme-specific service. A department homepage or a PDF is not an application portal.
+- Follow official links from the department page when needed.
+- If the scheme is offline-only, set application_url to blank and application_url_status to OFFLINE_ONLY. Do not force an online URL.
+- If no scheme-specific official page can be confirmed after reasonable searches, leave official_url blank and set NOT_FOUND_AFTER_RESEARCH. Explain the searches/sources checked.
+- If evidence conflicts, do not guess. Mark NEEDS_MANUAL_REVIEW and explain.
+- Do not mark a link VERIFIED just because its domain looks governmental.
+- Keep the original myScheme link only in original_official_url for audit. Never put it in the active official_url or application_url fields.
+
+PROCESS ALL ROWS RELIABLY
+- Create a progress/checkpoint file so work can resume without losing completed research.
+- Work in batches (for example 25–50 rows), but continue until all 4,693 have been processed.
+- Deduplicate repeated URLs and shared schemes where useful, but verify that each row's scheme and state really match before reusing a result.
+- Keep a per-row audit log with slug, scheme name, search terms, accepted URL, source URL, status, and verification note.
+- Retry broken or redirected links. Record dead links as unresolved; do not silently replace them with unrelated department homepages.
+- Do not report completion unless the final output contains exactly 4,693 rows and every row has a final verification status.
+
+DATASET OUTPUT
+Create a final file named SchemeSaathi_Official_Portals_Complete.csv.
+- Keep all original columns and rows.
+- Set official_url to the verified scheme information page, or blank if not verified.
+- Set application_url to the verified direct application portal, or blank when offline/unavailable.
+- Keep original_official_url and original_apply_url for traceability.
+- Add official_url_status, application_url_status, source_url, verification_note, verified_at, and verification_source_title.
+- Ensure no active official_url or application_url contains myscheme.gov.in.
+- Create a second file SchemeSaathi_Unresolved_Portals.csv containing every row marked NOT_FOUND_AFTER_RESEARCH or NEEDS_MANUAL_REVIEW, with the reason and sources checked.
+- Create SchemeSaathi_Verification_Report.txt with exact counts: total processed, verified information pages, verified application portals, offline-only schemes, not found after research, manual review, broken URLs, and remaining pending. Counts must add up to 4,693. Also list the schemes with no verified official portal, not merely those whose original link was a PDF.
+
+WEBSITE IMPLEMENTATION
+Inspect the existing project first, then update the actual files that load and display scheme records.
+- The “Official Website” button must open only official_url when official_url_status is VERIFIED.
+- The “Apply Now” button must open only application_url when application_url_status is VERIFIED.
+- Never use official_url as a substitute for application_url, and never use application_url as a substitute for official_url.
+- If the scheme is offline-only, show a clear “This scheme uses an offline application process” message and show the existing application_process instructions.
+- If no verified portal exists, show “Official portal not verified / currently unavailable” rather than linking to myScheme or guessing.
+- Hide or disable the Apply Now button when no verified application_url exists.
+- Open external links safely in a new tab using target="_blank" and rel="noopener noreferrer".
+- Preserve the current SchemeSaathi branding, layout, scheme cards, search, filters, eligibility checker, details page, and responsive behavior.
+- Do not rewrite scheme descriptions, benefits, eligibility, or documents unless required for a link bug.
+- Add defensive validation so any myScheme URL is blocked from active buttons and never used as fallback.
+- Keep the dataset local/static if that is how the current project works. Do not add Supabase or a new backend.
+
+TESTING AND FINAL DELIVERY
+- Run the project using its existing setup and test it.
+- Test at least 20 schemes from different states/categories plus every edge case (verified official page, verified application portal, PDF-only source, offline-only, missing URL, unresolved URL).
+- Programmatically scan the final dataset and source code to confirm there are zero active myScheme redirects.
+- Confirm all 4,693 records remain present, with no duplicate slugs introduced and no original scheme data lost.
+- Provide the updated project files, SchemeSaathi_Official_Portals_Complete.csv, SchemeSaathi_Unresolved_Portals.csv, and SchemeSaathi_Verification_Report.txt.
+- In your final response, state exactly what you changed, the exact counts, the number of schemes for which no official portal was found after research, the number marked offline-only, and any remaining manual-review cases.
+- Do not claim that all schemes are complete if any records remain pending or unverified. State the limitation honestly and continue processing as far as your tools allow.

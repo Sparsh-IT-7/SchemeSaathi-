@@ -1,0 +1,1466 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SchemeSaathi — Your Gateway to Government Benefits</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d10bc358cec6ed40===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#123B65',
+        'on-primary-navy': '#FFFFFF',
+        'government-blue': '#1769AA',
+        'on-government-blue': '#FFFFFF',
+        'saffron': '#F59A23',
+        'on-saffron': '#123B65',
+        'white': '#FFFFFF',
+        'light-background': '#F4F7FA',
+        'dark-text': '#263445',
+        'success-green': '#21865B',
+        'on-success-green': '#FFFFFF',
+        'border-grey': '#DCE3EA',
+        'primary': '#123B65',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E4FF',
+        'on-primary-container': '#001C38',
+        'secondary': '#1769AA',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E9F1FF',
+        'on-secondary-container': '#001D36',
+        'accent': '#F59A23',
+        'on-accent': '#123B65',
+        'accent-container': '#FFEEE0',
+        'on-accent-container': '#2C1700',
+        'surface': '#FFFFFF',
+        'on-surface': '#263445',
+        'surface-subtle': '#F4F7FA',
+        'surface-container': '#EDF1FA',
+        'on-surface-muted': '#515F72',
+        'outline': '#DCE3EA',
+        'outline-strong': '#B9C8DD',
+        'success': '#21865B',
+        'on-success': '#FFFFFF',
+        'success-container': '#BFFFD9',
+        'on-success-container': '#002112',
+        'warning': '#895100',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDCBC',
+        'on-warning-container': '#2C1700',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'dark-primary': '#1D4E89',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#172A46',
+        'dark-on-primary-container': '#BFDBFE',
+        'dark-secondary': '#1E64A8',
+        'dark-on-secondary': '#FFFFFF',
+        'dark-secondary-text': '#60A5FA',
+        'dark-secondary-container': '#172554',
+        'dark-on-secondary-container': '#DBEAFE',
+        'dark-accent': '#F59A23',
+        'dark-on-accent': '#0F172A',
+        'dark-accent-container': '#422006',
+        'dark-on-accent-container': '#FDE68A',
+        'dark-surface': '#0F172A',
+        'dark-on-surface': '#E2E8F0',
+        'dark-surface-subtle': '#0B1120',
+        'dark-surface-container': '#1E293B',
+        'dark-on-surface-muted': '#94A3B8',
+        'dark-outline': '#293548',
+        'dark-outline-strong': '#3E4E68',
+        'dark-success': '#15803D',
+        'dark-on-success': '#FFFFFF',
+        'dark-success-text': '#34D399',
+        'dark-success-container': '#064E3B',
+        'dark-on-success-container': '#A7F3D0',
+        'dark-warning': '#D97706',
+        'dark-on-warning': '#2A2A2A',
+        'dark-warning-container': '#451A03',
+        'dark-on-warning-container': '#FDE68A',
+        'dark-error': '#DC2626',
+        'dark-on-error': '#FFFFFF',
+        'dark-error-container': '#450A0A',
+        'dark-on-error-container': '#FECACA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    (function() {
+      try {
+        if (localStorage.getItem('schemesaathi_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', 'Noto Sans Devanagari', sans-serif; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-surface-subtle dark:bg-dark-surface-subtle text-on-surface dark:text-dark-on-surface flex flex-col transition-colors duration-state-change">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-primary dark:bg-dark-surface-container text-on-primary dark:text-dark-on-surface border-b border-secondary dark:border-dark-outline">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <a href="#main-content" data-design-text-token="label-md" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">Skip to Main Content</a>
+        <span class="text-outline-strong dark:text-dark-outline-strong hidden sm:inline" aria-hidden="true">|</span>
+        <a href="#footer" data-design-text-token="label-md" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline hidden sm:inline">Accessibility</a>
+        <a href="#footer" data-design-text-token="label-md" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline hidden md:inline">Contact Us</a>
+        <a href="#faq" data-design-text-token="label-md" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline hidden md:inline">Help Centre</a>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <div class="flex items-center gap-1 border-r border-secondary dark:border-dark-outline pr-gutter-sm" role="group" aria-label="Text size controls">
+          <button type="button" onclick="adjustFontSize(-1)" class="px-1.5 py-0.5 rounded-sm hover:bg-secondary dark:hover:bg-dark-primary text-on-primary dark:text-dark-on-surface font-label text-label-md" aria-label="Decrease text size">A-</button>
+          <button type="button" onclick="adjustFontSize(0)" class="px-1.5 py-0.5 rounded-sm bg-secondary dark:bg-dark-primary text-on-secondary font-label text-label-md" aria-label="Reset text size">A</button>
+          <button type="button" onclick="adjustFontSize(1)" class="px-1.5 py-0.5 rounded-sm hover:bg-secondary dark:hover:bg-dark-primary text-on-primary dark:text-dark-on-surface font-label text-label-md" aria-label="Increase text size">A+</button>
+        </div>
+        <div class="flex items-center gap-1" role="group" aria-label="Language selector">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-accent" aria-hidden="true"></i>
+          <select id="lang-select" onchange="switchLanguage(this.value)" aria-label="Select Language" class="bg-primary dark:bg-dark-surface-container text-on-primary dark:text-dark-on-surface border-0 py-0 pl-1 pr-6 text-label-md font-label focus:ring-1 focus:ring-accent rounded-sm cursor-pointer">
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+            <option value="mr">मराठी</option>
+          </select>
+        </div>
+        <span class="text-outline-strong dark:text-dark-outline-strong hidden sm:inline" aria-hidden="true">|</span>
+        <a href="../auth/Authentication.html" data-design-text-token="label-md" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline hidden sm:inline">Sign In</a>
+        <a href="../auth/Authentication.html?tab=register" data-design-text-token="label-md" class="font-label text-label-md text-accent hover:underline hidden sm:inline">Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header & Navigation -->
+  <header class="bg-surface dark:bg-dark-surface border-b border-outline dark:border-dark-outline sticky top-0 z-40 transition-colors duration-state-change">
+    <div class="h-1 bg-accent w-full"></div>
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-3 flex items-center justify-between gap-2 sm:gap-gutter-md">
+      <!-- Brand Identity -->
+      <a href="../homepage/SchemeSaathiHomepage.html" class="flex items-center gap-2.5 sm:gap-3 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
+        <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+          <rect width="42" height="42" rx="10" fill="#123B65"></rect>
+          <path d="M21 8L32 13V21C32 27.6 27.3 33.4 21 35C14.7 33.4 10 27.6 10 21V13L21 8Z" fill="#1769AA" stroke="#FFFFFF" stroke-width="1.5"></path>
+          <circle cx="21" cy="18" r="3.5" fill="#F59A23"></circle>
+          <path d="M15.5 27.5C16.8 24.8 18.7 23.5 21 23.5C23.3 23.5 25.2 24.8 26.5 27.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <div class="flex flex-col min-w-0">
+          <div class="flex items-center gap-2">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary dark:text-dark-on-surface truncate">SchemeSaathi</span>
+            <span data-design-text-token="label-sm" class="hidden 2xl:inline-flex items-center px-2 py-0.5 rounded-full bg-accent-container dark:bg-dark-accent-container text-on-accent-container dark:text-dark-on-accent-container font-label text-label-sm">AI-Powered Citizen Assistance Platform</span>
+          </div>
+          <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted truncate">Your Gateway to Government Benefits.</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-md">
+        <a href="../homepage/SchemeSaathiHomepage.html" data-design-text-token="label-lg" class="font-label text-label-lg text-secondary dark:text-dark-secondary-text border-b-2 border-accent pb-1">Home</a>
+        <a href="../scheme-finder/PersonalisedSchemeFinder.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text transition-colors duration-state-change">Find Schemes</a>
+        <a href="#categories" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text transition-colors duration-state-change">Categories</a>
+        <a href="../recommendations/RecommendationDashboard.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text transition-colors duration-state-change">Recommendations</a>
+        <a href="../eligibility-checker/EligibilityChecker.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text transition-colors duration-state-change">Eligibility Checker</a>
+        <a href="../document-checklist/DocumentChecklist.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text transition-colors duration-state-change">Document Checklist</a>
+        <a href="../application-guidance/ApplicationGuidance.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text transition-colors duration-state-change">Application Guide</a>
+      </nav>
+
+      <!-- Header Actions & Interactive Icon Popups -->
+      <div id="header-actions-bar" class="flex items-center gap-1 sm:gap-1.5 shrink-0 relative">
+        <!-- Notifications -->
+        <button type="button" data-popup-trigger="popup-notifications" onclick="togglePopup(&#39;popup-notifications&#39;, event)" aria-label="Notifications" aria-expanded="false" aria-controls="popup-notifications" title="Notifications" class="relative inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="bell" class="w-4 h-4" aria-hidden="true"></i>
+          <span id="notif-badge" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-accent text-on-accent font-label text-[10px] leading-none inline-flex items-center justify-center">3</span>
+        </button>
+
+        <!-- Language -->
+        <button type="button" data-popup-trigger="popup-language" onclick="togglePopup(&#39;popup-language&#39;, event)" aria-label="Language options" aria-expanded="false" aria-controls="popup-language" title="Language" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="languages" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+
+        <!-- Settings -->
+        <button type="button" data-popup-trigger="popup-settings" onclick="togglePopup(&#39;popup-settings&#39;, event)" aria-label="Display settings" aria-expanded="false" aria-controls="popup-settings" title="Settings" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="settings" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+
+        <!-- Help -->
+        <button type="button" data-popup-trigger="popup-help" onclick="togglePopup(&#39;popup-help&#39;, event)" aria-label="Help and support" aria-expanded="false" aria-controls="popup-help" title="Help" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="help-circle" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button type="button" id="theme-toggle-btn" onclick="toggleThemeWithFeedback(event)" aria-label="Switch to Dark Mode" title="Toggle Dark / Light Mode" class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden" aria-hidden="true"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block text-accent" aria-hidden="true"></i>
+        </button>
+
+        <!-- Profile -->
+        <button type="button" data-popup-trigger="popup-profile" onclick="togglePopup(&#39;popup-profile&#39;, event)" aria-label="Citizen profile" aria-expanded="false" aria-controls="popup-profile" title="Profile" class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="user" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+
+        <div class="hidden xl:flex items-center gap-gutter-sm pl-1">
+          <a href="../auth/Authentication.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-3 py-2 rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login</span>
+          </a>
+          <a href="../scheme-finder/PersonalisedSchemeFinder.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-3 py-2 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Get Started</span>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-outline dark:border-dark-outline text-primary dark:text-dark-on-surface hover:bg-surface-subtle dark:hover:bg-dark-surface-container">
+          <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+        </button>
+
+        <!-- Popup: Notifications -->
+        <div id="popup-notifications" role="dialog" aria-label="Notifications" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline">
+            <div class="flex items-center gap-2">
+              <i data-lucide="bell" class="w-4 h-4 text-secondary dark:text-dark-secondary-text" aria-hidden="true"></i>
+              <span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Notifications</span>
+            </div>
+            <button type="button" onclick="markAllNotificationsRead()" class="font-label text-label-sm text-secondary dark:text-dark-secondary-text hover:underline cursor-pointer">Mark all read</button>
+          </div>
+          <div id="notif-list" class="flex flex-col gap-2">
+            <a href="../scheme-details/SchemeDetails.html?scheme=post-matric" class="notif-item p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary transition-colors flex items-start gap-2.5">
+              <span class="notif-dot w-2 h-2 rounded-full bg-accent mt-1.5 shrink-0"></span>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="font-label text-label-md text-primary dark:text-dark-on-surface">Post-Matric Scholarship</span>
+                <span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Applications close on 31 Dec 2026</span>
+              </div>
+            </a>
+            <a href="../eligibility-checker/EligibilityChecker.html" class="notif-item p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary transition-colors flex items-start gap-2.5">
+              <span class="notif-dot w-2 h-2 rounded-full bg-accent mt-1.5 shrink-0"></span>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="font-label text-label-md text-primary dark:text-dark-on-surface">PM-KISAN 19th Instalment</span>
+                <span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">e-KYC verification window is open</span>
+              </div>
+            </a>
+            <a href="../document-checklist/DocumentChecklist.html" class="notif-item p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary transition-colors flex items-start gap-2.5">
+              <span class="notif-dot w-2 h-2 rounded-full bg-accent mt-1.5 shrink-0"></span>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="font-label text-label-md text-primary dark:text-dark-on-surface">Document Checklist</span>
+                <span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">3 of 5 certificates marked ready</span>
+              </div>
+            </a>
+          </div>
+          <a href="../citizen-dashboard/CitizenDashboard.html" class="text-center pt-2 border-t border-outline dark:border-dark-outline font-label text-label-md text-secondary dark:text-dark-secondary-text hover:underline">View all alerts in Citizen Dashboard</a>
+        </div>
+
+        <!-- Popup: Language -->
+        <div id="popup-language" role="dialog" aria-label="Language Selector" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-64 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-2">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline">
+            <span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Select Language</span>
+            <button type="button" onclick="closeAllPopups()" aria-label="Close language popup" class="text-on-surface-muted dark:text-dark-on-surface-muted hover:text-primary dark:hover:text-dark-on-surface"><i data-lucide="x" class="w-4 h-4"></i></button>
+          </div>
+          <button type="button" onclick="selectPopupLanguage(&#39;en&#39;)" data-lang-opt="en" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container font-label text-label-md cursor-pointer">
+            <span>English</span>
+            <i data-lucide="check" class="w-4 h-4 lang-check" aria-hidden="true"></i>
+          </button>
+          <button type="button" onclick="selectPopupLanguage(&#39;hi&#39;)" data-lang-opt="hi" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-md cursor-pointer">
+            <span>हिंदी (Hindi)</span>
+            <i data-lucide="check" class="w-4 h-4 lang-check hidden" aria-hidden="true"></i>
+          </button>
+          <button type="button" onclick="selectPopupLanguage(&#39;mr&#39;)" data-lang-opt="mr" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-md cursor-pointer">
+            <span>मराठी (Marathi)</span>
+            <i data-lucide="check" class="w-4 h-4 lang-check hidden" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <!-- Popup: Settings -->
+        <div id="popup-settings" role="dialog" aria-label="Display Settings" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline">
+            <span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Display &amp; Accessibility</span>
+            <button type="button" onclick="closeAllPopups()" aria-label="Close settings popup" class="text-on-surface-muted dark:text-dark-on-surface-muted hover:text-primary dark:hover:text-dark-on-surface"><i data-lucide="x" class="w-4 h-4"></i></button>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Theme Mode</span>
+            <div class="inline-flex rounded border border-outline dark:border-dark-outline overflow-hidden">
+              <button type="button" onclick="setThemeMode(&#39;light&#39;)" class="px-2.5 py-1 text-label-sm font-label bg-secondary-container dark:bg-dark-surface text-secondary dark:text-dark-on-surface-muted cursor-pointer">Light</button>
+              <button type="button" onclick="setThemeMode(&#39;dark&#39;)" class="px-2.5 py-1 text-label-sm font-label bg-surface dark:bg-dark-secondary text-on-surface-muted dark:text-on-secondary cursor-pointer">Dark</button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Text Size</span>
+            <div class="inline-flex items-center gap-1">
+              <button type="button" onclick="adjustFontSize(-1)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface hover:bg-surface-subtle dark:hover:bg-dark-surface-container cursor-pointer">A-</button>
+              <button type="button" onclick="adjustFontSize(0)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface hover:bg-surface-subtle dark:hover:bg-dark-surface-container cursor-pointer">A</button>
+              <button type="button" onclick="adjustFontSize(1)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface hover:bg-surface-subtle dark:hover:bg-dark-surface-container cursor-pointer">A+</button>
+            </div>
+          </div>
+          <div class="pt-2 border-t border-outline dark:border-dark-outline flex items-center justify-between text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">
+            <span>Saved automatically</span>
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-success dark:text-dark-success-text" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <!-- Popup: Help -->
+        <div id="popup-help" role="dialog" aria-label="Help and Support" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline">
+            <span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Citizen Help &amp; Support</span>
+            <button type="button" onclick="closeAllPopups()" aria-label="Close help popup" class="text-on-surface-muted dark:text-dark-on-surface-muted hover:text-primary dark:hover:text-dark-on-surface"><i data-lucide="x" class="w-4 h-4"></i></button>
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <a href="../eligibility-checker/EligibilityChecker.html" class="flex items-center justify-between px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">
+              <span>Check Scheme Eligibility</span>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-on-surface-muted" aria-hidden="true"></i>
+            </a>
+            <a href="../document-checklist/DocumentChecklist.html" class="flex items-center justify-between px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">
+              <span>Required Document Checklist</span>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-on-surface-muted" aria-hidden="true"></i>
+            </a>
+            <a href="../application-guidance/ApplicationGuidance.html" class="flex items-center justify-between px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">
+              <span>Step-by-Step Application Guide</span>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-on-surface-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline text-body-sm">
+            <p class="font-label text-label-md text-primary dark:text-dark-on-surface">Toll-Free Helpline: 1800-11-XXXX</p>
+            <p class="text-on-surface-muted dark:text-dark-on-surface-muted">Mon–Sat • 9:00 AM – 6:00 PM IST</p>
+          </div>
+          <button type="button" onclick="closeAllPopups(); toggleChat();" class="w-full py-2 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-md cursor-pointer">Open AI Scheme Assistant</button>
+        </div>
+
+        <!-- Popup: Profile -->
+        <div id="popup-profile" role="dialog" aria-label="Citizen Profile" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-3 pb-2.5 border-b border-outline dark:border-dark-outline">
+            <span class="w-10 h-10 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container inline-flex items-center justify-center font-headline text-title-md shrink-0">AS</span>
+            <div class="min-w-0">
+              <p class="font-title text-title-sm text-primary dark:text-dark-on-surface truncate">Aarav Sharma</p>
+              <p class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted truncate">Citizen • Pune, Maharashtra</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <a href="../citizen-dashboard/CitizenDashboard.html" class="flex items-center gap-2 px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">
+              <i data-lucide="layout-dashboard" class="w-4 h-4 text-secondary dark:text-dark-secondary-text" aria-hidden="true"></i>
+              <span>Citizen Dashboard</span>
+            </a>
+            <a href="../recommendations/RecommendationDashboard.html" class="flex items-center gap-2 px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">
+              <i data-lucide="sparkles" class="w-4 h-4 text-accent" aria-hidden="true"></i>
+              <span>My Recommendations (12)</span>
+            </a>
+            <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-2 px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">
+              <i data-lucide="shield-check" class="w-4 h-4 text-success dark:text-dark-success-text" aria-hidden="true"></i>
+              <span>Admin Console</span>
+            </a>
+          </div>
+          <div class="pt-2 border-t border-outline dark:border-dark-outline flex items-center justify-between gap-2">
+            <a href="../auth/Authentication.html" class="flex-1 text-center py-1.5 rounded border border-outline-strong dark:border-dark-outline-strong text-primary dark:text-dark-on-surface font-label text-label-md hover:bg-surface-subtle dark:hover:bg-dark-surface-container">Sign In</a>
+            <a href="../auth/Authentication.html?tab=register" class="flex-1 text-center py-1.5 rounded bg-secondary dark:bg-dark-secondary text-on-secondary font-label text-label-md hover:bg-primary dark:hover:bg-dark-primary">Register</a>
+          </div>
+        </div>
+
+        <!-- Theme Status Toast -->
+        <div id="popup-theme-toast" role="status" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-64 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg px-3 py-2.5 flex items-center justify-between gap-2">
+          <span id="theme-toast-text" class="font-label text-label-md text-primary dark:text-dark-on-surface">Switched to Dark Mode</span>
+          <button type="button" onclick="togglePopup(&#39;popup-settings&#39;, event)" class="font-label text-label-sm text-secondary dark:text-dark-secondary-text hover:underline cursor-pointer">Settings</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" hidden class="lg:hidden bg-surface dark:bg-dark-surface border-t border-outline dark:border-dark-outline px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="../homepage/SchemeSaathiHomepage.html" class="px-3 py-2 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container font-label text-label-lg">Home</a>
+      <a href="../scheme-finder/PersonalisedSchemeFinder.html" class="px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">Find Schemes</a>
+      <a href="#categories" onclick="toggleMobileMenu()" class="px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">Categories</a>
+      <a href="../recommendations/RecommendationDashboard.html" class="px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">Recommendations</a>
+      <a href="../eligibility-checker/EligibilityChecker.html" class="px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">Eligibility Checker</a>
+      <a href="../document-checklist/DocumentChecklist.html" class="px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">Document Checklist</a>
+      <a href="../application-guidance/ApplicationGuidance.html" class="px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">Application Guide</a>
+      <div class="pt-gutter-sm border-t border-outline dark:border-dark-outline grid grid-cols-3 gap-gutter-sm sm:hidden">
+        <button type="button" onclick="toggleMobileMenu(); togglePopup(&#39;popup-language&#39;, event);" class="py-2 rounded border border-outline dark:border-dark-outline text-primary dark:text-dark-on-surface font-label text-label-sm">Language</button>
+        <button type="button" onclick="toggleMobileMenu(); togglePopup(&#39;popup-settings&#39;, event);" class="py-2 rounded border border-outline dark:border-dark-outline text-primary dark:text-dark-on-surface font-label text-label-sm">Settings</button>
+        <button type="button" onclick="toggleMobileMenu(); togglePopup(&#39;popup-help&#39;, event);" class="py-2 rounded border border-outline dark:border-dark-outline text-primary dark:text-dark-on-surface font-label text-label-sm">Help</button>
+      </div>
+      <div class="pt-gutter-sm border-t border-outline dark:border-dark-outline grid grid-cols-2 gap-gutter-sm">
+        <a href="../auth/Authentication.html" class="text-center px-3 py-2.5 rounded border border-outline-strong dark:border-dark-outline-strong text-primary dark:text-dark-on-surface font-label text-label-lg">Login</a>
+        <a href="../scheme-finder/PersonalisedSchemeFinder.html" class="text-center px-3 py-2.5 rounded bg-secondary dark:bg-dark-secondary text-on-secondary font-label text-label-lg">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1">
+
+    <!-- Hero Section -->
+    <section class="bg-surface dark:bg-dark-surface border-b border-outline dark:border-dark-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-accent-container dark:bg-dark-accent-container text-on-accent-container dark:text-dark-on-accent-container font-label text-label-md">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5" aria-hidden="true"></i>
+            <span id="i18n-hero-badge">AI-POWERED GOVERNMENT SCHEME DISCOVERY</span>
+          </span>
+          <h1 id="i18n-hero-title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-primary dark:text-dark-on-surface text-balance">
+            Government Benefits Made Simple for Every Citizen.
+          </h1>
+          <p id="i18n-hero-desc" data-design-text-token="body-lg" class="text-body-lg text-on-surface-muted dark:text-dark-on-surface-muted text-pretty max-w-prose">
+            Discover government schemes that match your profile. Check your eligibility, understand required documents and get guided through the application process – all in one place.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../scheme-finder/PersonalisedSchemeFinder.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change">
+              <i data-lucide="compass" class="w-4 h-4" aria-hidden="true"></i>
+              <span id="i18n-hero-cta1" data-design-text-token="label-lg" class="font-label text-label-lg">Find My Schemes</span>
+            </a>
+            <a href="#scheme-search" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change">
+              <span id="i18n-hero-cta2" data-design-text-token="label-lg" class="font-label text-label-lg">Explore All Schemes</span>
+            </a>
+          </div>
+          <!-- Trust Indicators -->
+          <div class="pt-gutter-md border-t border-outline dark:border-dark-outline flex flex-wrap items-center gap-gutter-lg">
+            <div class="flex items-center gap-2 text-on-surface dark:text-dark-on-surface">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-success dark:text-dark-success-text shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Personalised Recommendations</span>
+            </div>
+            <div class="flex items-center gap-2 text-on-surface dark:text-dark-on-surface">
+              <i data-lucide="shield-check" class="w-4 h-4 text-secondary dark:text-dark-secondary-text shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Transparent Eligibility</span>
+            </div>
+            <div class="flex items-center gap-2 text-on-surface dark:text-dark-on-surface">
+              <i data-lucide="languages" class="w-4 h-4 text-warning dark:text-accent shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Multilingual Assistance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Illustration + Floating Cards -->
+        <div class="lg:col-span-6 relative">
+          <div class="rounded-lg border border-outline dark:border-dark-outline bg-surface-subtle dark:bg-dark-surface-container p-gutter-sm shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJ-mNBbxjBYT0p3W66pA7tgsx4wdtUa5tBKeb5EsrVEFdPZdZoqdI75QhzQ8Gdirqp4Nda9iFCvHGSWz484HxVfqMoC5vvs3Wm2t6tYMAB1RF5nBnTvxqlLE6_EIAaL14JAZ3y0Resr986hQ1D9aRK7Vxvt8LL55n2E1SHNuV24zuGWatlTnHbr3VzT2EQDPCJHfd38xyXwFMUM9LgVdauZgVw8HvJY0k6kuxG6WNkgu7Y_j0AhB1kFcxRvgyY" alt="Indian citizen accessing digital government scheme services on a laptop" class="w-full h-80 lg:h-96 object-cover rounded-md" data-stitch-original-src="d5d58e31ede5b4b3===../../images/hero_citizen_portal.jpg">
+          </div>
+          <!-- Floating Status Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm mt-gutter-md relative">
+            <button type="button" onclick="openHeroCardPopup(&#39;schemes&#39;, event)" class="text-left bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary dark:hover:border-dark-secondary-text rounded-md p-3 shadow-sm flex items-center gap-2.5 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span class="w-8 h-8 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container inline-flex items-center justify-center shrink-0">
+                <i data-lucide="file-search" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-primary dark:text-dark-on-surface">Personalised Scheme Found</p>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted tabular-nums">12 matches</p>
+              </div>
+            </button>
+            <button type="button" onclick="openHeroCardPopup(&#39;eligibility&#39;, event)" class="text-left bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-success dark:hover:border-dark-success-text rounded-md p-3 shadow-sm flex items-center gap-2.5 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span class="w-8 h-8 rounded bg-success-container dark:bg-dark-success-container text-on-success-container dark:text-dark-on-success-container inline-flex items-center justify-center shrink-0">
+                <i data-lucide="badge-check" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-primary dark:text-dark-on-surface">Eligibility Matched</p>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Criteria verified</p>
+              </div>
+            </button>
+            <button type="button" onclick="openHeroCardPopup(&#39;documents&#39;, event)" class="text-left bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-accent rounded-md p-3 shadow-sm flex items-center gap-2.5 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span class="w-8 h-8 rounded bg-accent-container dark:bg-dark-accent-container text-on-accent-container dark:text-dark-on-accent-container inline-flex items-center justify-center shrink-0">
+                <i data-lucide="folder-check" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-primary dark:text-dark-on-surface">Documents Ready</p>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Checklist prepared</p>
+              </div>
+            </button>
+
+            <!-- Hero Card Info Popover -->
+            <div id="hero-card-popover" role="dialog" aria-label="Feature details" hidden class="ss-popup absolute left-0 right-0 top-full mt-2 z-30 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <p id="hero-popover-title" class="font-title text-title-sm text-primary dark:text-dark-on-surface"></p>
+                <p id="hero-popover-desc" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted"></p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <a id="hero-popover-link" href="../recommendations/RecommendationDashboard.html" class="px-3 py-1.5 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-md">Open</a>
+                <button type="button" onclick="closeAllPopups()" aria-label="Close details" class="p-1.5 rounded border border-outline dark:border-dark-outline text-on-surface-muted dark:text-dark-on-surface-muted hover:text-primary dark:hover:text-dark-on-surface cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Scheme Search Section -->
+    <section id="scheme-search" class="py-section bg-surface-subtle dark:bg-dark-surface-subtle border-b border-outline dark:border-dark-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-xs">
+          <h2 id="i18n-search-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary dark:text-dark-on-surface">Find the Right Government Scheme for You</h2>
+          <p data-design-text-token="body-lg" class="text-body-lg text-on-surface-muted dark:text-dark-on-surface-muted">Search thousands of opportunities and discover benefits relevant to your needs.</p>
+        </div>
+
+        <!-- Search & Filter Box -->
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row gap-gutter-sm">
+            <div class="relative flex-1 flex items-center">
+              <span aria-hidden="true" class="absolute left-3.5 text-on-surface-muted dark:text-dark-on-surface-muted pointer-events-none">
+                <i data-lucide="search" class="w-5 h-5"></i>
+              </span>
+              <input id="search-input" type="search" oninput="filterSchemes()" placeholder="Search by scheme name, category, benefit or keyword..." class="w-full rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container pl-11 pr-4 py-3 text-body-md text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:ring-2 focus:ring-primary-container dark:focus:ring-dark-primary-container focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </div>
+            <button type="button" onclick="filterSchemes()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-gutter-lg py-3 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary transition-colors duration-state-change shrink-0">
+              <i data-lucide="search" class="w-4 h-4" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Search Schemes</span>
+            </button>
+          </div>
+
+          <!-- Popular Search Tags -->
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted dark:text-dark-on-surface-muted">Popular searches:</span>
+            <button type="button" onclick="applyTagFilter(&#39;Scholarship&#39;)" class="px-3 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container hover:bg-primary-container dark:hover:bg-dark-primary-container font-label text-label-md transition-colors">Student Scholarships</button>
+            <button type="button" onclick="applyTagFilter(&#39;Farmer&#39;)" class="px-3 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container hover:bg-primary-container dark:hover:bg-dark-primary-container font-label text-label-md transition-colors">Farmer Benefits</button>
+            <button type="button" onclick="applyTagFilter(&#39;Women&#39;)" class="px-3 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container hover:bg-primary-container dark:hover:bg-dark-primary-container font-label text-label-md transition-colors">Women Welfare</button>
+            <button type="button" onclick="applyTagFilter(&#39;Health&#39;)" class="px-3 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container hover:bg-primary-container dark:hover:bg-dark-primary-container font-label text-label-md transition-colors">Health Assistance</button>
+            <button type="button" onclick="applyTagFilter(&#39;Employment&#39;)" class="px-3 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container hover:bg-primary-container dark:hover:bg-dark-primary-container font-label text-label-md transition-colors">Employment</button>
+            <button type="button" onclick="applyTagFilter(&#39;Senior&#39;)" class="px-3 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container hover:bg-primary-container dark:hover:bg-dark-primary-container font-label text-label-md transition-colors">Senior Citizen Benefits</button>
+          </div>
+
+          <!-- 6 Filters Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-gutter-sm pt-gutter-sm border-t border-outline dark:border-dark-outline">
+            <select id="filter-state" onchange="filterSchemes()" aria-label="Filter by State" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <option value>All States</option>
+              <option value="All India">Central (All India)</option>
+              <option value="Maharashtra">Maharashtra</option>
+              <option value="Karnataka">Karnataka</option>
+              <option value="Uttar Pradesh">Uttar Pradesh</option>
+            </select>
+            <select id="filter-age" onchange="filterSchemes()" aria-label="Filter by Age Group" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <option value>Any Age Group</option>
+              <option value="18-25">18–25 Years</option>
+              <option value="26-59">26–59 Years</option>
+              <option value="60+">60+ Senior Citizen</option>
+            </select>
+            <select id="filter-occupation" onchange="filterSchemes()" aria-label="Filter by Occupation" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <option value>All Occupations</option>
+              <option value="Student">Student</option>
+              <option value="Farmer">Farmer</option>
+              <option value="Self-employed">Self-employed</option>
+              <option value="Senior Citizen">Senior Citizen</option>
+            </select>
+            <select id="filter-income" onchange="filterSchemes()" aria-label="Filter by Income Range" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <option value>Any Income Range</option>
+              <option value="Up to 2.5L">Up to ₹2.5 Lakh</option>
+              <option value="Up to 8L">Up to ₹8 Lakh</option>
+              <option value="No Limit">No Income Limit</option>
+            </select>
+            <select id="filter-education" onchange="filterSchemes()" aria-label="Filter by Education" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <option value>Any Education</option>
+              <option value="Class 10+">Class 10 / 12</option>
+              <option value="Graduate">Graduate / Higher</option>
+              <option value="Any">No Minimum</option>
+            </select>
+            <select id="filter-category" onchange="filterSchemes()" aria-label="Filter by Scheme Category" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <option value>All Categories</option>
+              <option value="Education &amp; Scholarships">Education &amp; Scholarships</option>
+              <option value="Agriculture &amp; Farmers">Agriculture &amp; Farmers</option>
+              <option value="Women &amp; Child Welfare">Women &amp; Child Welfare</option>
+              <option value="Employment &amp; Skill Development">Employment &amp; Skill Development</option>
+              <option value="Healthcare">Healthcare</option>
+              <option value="Housing &amp; Infrastructure">Housing &amp; Infrastructure</option>
+              <option value="Senior Citizens">Senior Citizens</option>
+              <option value="Business &amp; Entrepreneurship">Business &amp; Entrepreneurship</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Live Search Results Bar -->
+        <div class="flex items-center justify-between">
+          <p id="results-count" data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted tabular-nums">Showing 6 verified schemes</p>
+          <button type="button" onclick="resetFilters()" class="text-label-lg font-label text-secondary dark:text-dark-secondary-text hover:underline">Reset Filters</button>
+        </div>
+
+        <!-- Interactive Scheme Results Grid -->
+        <div id="scheme-results-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 Scheme Categories -->
+    <section id="categories" class="py-section bg-surface dark:bg-dark-surface border-b border-outline dark:border-dark-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary dark:text-dark-on-surface">Explore by Government Service Category</h2>
+            <p data-design-text-token="body-lg" class="text-body-lg text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Browse central and state welfare programmes organised by citizen life stage and need.</p>
+          </div>
+          <a href="../scheme-finder/PersonalisedSchemeFinder.html" class="font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:underline inline-flex items-center gap-1 shrink-0">
+            <span>Personalise by Profile</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Category 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary dark:hover:border-dark-secondary-text transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-11 h-11 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container inline-flex items-center justify-center">
+                <i data-lucide="graduation-cap" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Education &amp; Scholarships</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Scholarships, financial aid and student support.</p>
+            </div>
+            <button type="button" onclick="selectCategory(&#39;Education &amp; Scholarships&#39;)" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:text-primary dark:hover:text-dark-on-surface">
+              <span>Explore</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </article>
+
+          <!-- Category 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary dark:hover:border-dark-secondary-text transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-11 h-11 rounded bg-success-container dark:bg-dark-success-container text-on-success-container dark:text-dark-on-success-container inline-flex items-center justify-center">
+                <i data-lucide="sprout" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Agriculture &amp; Farmers</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Farmer assistance, subsidies and agricultural support.</p>
+            </div>
+            <button type="button" onclick="selectCategory(&#39;Agriculture &amp; Farmers&#39;)" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:text-primary dark:hover:text-dark-on-surface">
+              <span>Explore</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </article>
+
+          <!-- Category 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary dark:hover:border-dark-secondary-text transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-11 h-11 rounded bg-accent-container dark:bg-dark-accent-container text-on-accent-container dark:text-dark-on-accent-container inline-flex items-center justify-center">
+                <i data-lucide="heart-handshake" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Women &amp; Child Welfare</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Women empowerment and child development schemes.</p>
+            </div>
+            <button type="button" onclick="selectCategory(&#39;Women &amp; Child Welfare&#39;)" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:text-primary dark:hover:text-dark-on-surface">
+              <span>Explore</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </article>
+
+          <!-- Category 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary dark:hover:border-dark-secondary-text transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-11 h-11 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container inline-flex items-center justify-center">
+                <i data-lucide="briefcase" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Employment &amp; Skill Development</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Job opportunities, training and skill development.</p>
+            </div>
+            <button type="button" onclick="selectCategory(&#39;Employment &amp; Skill Development&#39;)" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:text-primary dark:hover:text-dark-on-surface">
+              <span>Explore</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </article>
+
+          <!-- Category 5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary dark:hover:border-dark-secondary-text transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-11 h-11 rounded bg-error-container dark:bg-dark-error-container text-on-error-container dark:text-dark-on-error-container inline-flex items-center justify-center">
+                <i data-lucide="heart-pulse" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Healthcare</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Medical assistance and health insurance schemes.</p>
+            </div>
+            <button type="button" onclick="selectCategory(&#39;Healthcare&#39;)" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:text-primary dark:hover:text-dark-on-surface">
+              <span>Explore</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </article>
+
+          <!-- Category 6 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary dark:hover:border-dark-secondary-text transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-11 h-11 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container inline-flex items-center justify-center">
+                <i data-lucide="home" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Housing &amp; Infrastructure</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Housing support and rural development.</p>
+            </div>
+            <button type="button" onclick="selectCategory(&#39;Housing &amp; Infrastructure&#39;)" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:text-primary dark:hover:text-dark-on-surface">
+              <span>Explore</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </article>
+
+          <!-- Category 7 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary dark:hover:border-dark-secondary-text transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-11 h-11 rounded bg-warning-container dark:bg-dark-warning-container text-on-warning-container dark:text-dark-on-warning-container inline-flex items-center justify-center">
+                <i data-lucide="users" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Senior Citizens</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Pension and welfare assistance.</p>
+            </div>
+            <button type="button" onclick="selectCategory(&#39;Senior Citizens&#39;)" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:text-primary dark:hover:text-dark-on-surface">
+              <span>Explore</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </article>
+
+          <!-- Category 8 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary dark:hover:border-dark-secondary-text transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-11 h-11 rounded bg-accent-container dark:bg-dark-accent-container text-on-accent-container dark:text-dark-on-accent-container inline-flex items-center justify-center">
+                <i data-lucide="store" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Business &amp; Entrepreneurship</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Loans, subsidies and startup assistance.</p>
+            </div>
+            <button type="button" onclick="selectCategory(&#39;Business &amp; Entrepreneurship&#39;)" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg text-secondary dark:text-dark-secondary-text hover:text-primary dark:hover:text-dark-on-surface">
+              <span>Explore</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How SchemeSaathi Works -->
+    <section id="how-it-works" class="py-section bg-surface-subtle dark:bg-dark-surface-subtle border-b border-outline dark:border-dark-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary dark:text-dark-on-surface">How SchemeSaathi Works</h2>
+          <p data-design-text-token="body-lg" class="text-body-lg text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Four transparent steps from citizen profile to verified official portals.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-primary dark:bg-dark-primary text-on-primary inline-flex items-center justify-center font-label text-label-lg tabular-nums">1</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Create Your Profile</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Share basic details such as state, age, occupation, and annual family income.</p>
+          </div>
+          <div class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-secondary dark:bg-dark-secondary text-on-secondary inline-flex items-center justify-center font-label text-label-lg tabular-nums">2</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Discover Relevant Schemes</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Review central and state schemes ranked by relevance to your citizen profile.</p>
+          </div>
+          <div class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-accent text-on-accent inline-flex items-center justify-center font-label text-label-lg tabular-nums">3</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Check Your Eligibility</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Inspect a clear rule-by-rule comparison of matched and missing criteria.</p>
+          </div>
+          <div class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-success dark:bg-dark-success text-on-success inline-flex items-center justify-center font-label text-label-lg tabular-nums">4</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Apply with Confidence</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Prepare your document checklist and follow step-by-step guidance to the official portal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose SchemeSaathi & Official Resources -->
+    <section id="why-schemesaathi" class="py-section bg-surface dark:bg-dark-surface border-b border-outline dark:border-dark-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Why Choose SchemeSaathi -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary dark:text-dark-on-surface">Why Choose SchemeSaathi?</h2>
+          <p data-design-text-token="body-lg" class="text-body-lg text-on-surface-muted dark:text-dark-on-surface-muted">Built for clarity, accessibility, and citizen trust—with zero jargon.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+            <div class="p-gutter-md rounded-md border border-outline dark:border-dark-outline bg-surface-subtle dark:bg-dark-surface-container flex items-start gap-3">
+              <i data-lucide="user-check" class="w-5 h-5 text-secondary dark:text-dark-secondary-text shrink-0 mt-0.5" aria-hidden="true"></i>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Personalised Discovery</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Matches schemes to your exact state, occupation, and income bracket.</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded-md border border-outline dark:border-dark-outline bg-surface-subtle dark:bg-dark-surface-container flex items-start gap-3">
+              <i data-lucide="eye" class="w-5 h-5 text-secondary dark:text-dark-secondary-text shrink-0 mt-0.5" aria-hidden="true"></i>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Transparent Eligibility</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Explains why a scheme matches or needs more information—never black-box.</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded-md border border-outline dark:border-dark-outline bg-surface-subtle dark:bg-dark-surface-container flex items-start gap-3">
+              <i data-lucide="languages" class="w-5 h-5 text-secondary dark:text-dark-secondary-text shrink-0 mt-0.5" aria-hidden="true"></i>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Multilingual Assistance</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Switch effortlessly between English, हिंदी, and मराठी across the portal.</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded-md border border-outline dark:border-dark-outline bg-surface-subtle dark:bg-dark-surface-container flex items-start gap-3">
+              <i data-lucide="file-check-2" class="w-5 h-5 text-secondary dark:text-dark-secondary-text shrink-0 mt-0.5" aria-hidden="true"></i>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Easy Document Preparation</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Interactive checklists tell you what is required and where to obtain it.</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded-md border border-outline dark:border-dark-outline bg-surface-subtle dark:bg-dark-surface-container flex items-start gap-3 sm:col-span-2">
+              <i data-lucide="link" class="w-5 h-5 text-success dark:text-dark-success-text shrink-0 mt-0.5" aria-hidden="true"></i>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary dark:text-dark-on-surface">Verified Official Sources</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Every scheme entry cites its official ministry portal and last verification date.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Government Information & Resources -->
+        <div class="lg:col-span-5 bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-2">
+            <i data-lucide="landmark" class="w-5 h-5 text-primary dark:text-accent" aria-hidden="true"></i>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary dark:text-dark-on-surface">Government Information &amp; Resources</h2>
+          </div>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted">Official Government of India digital public infrastructure portals for verified applications:</p>
+          <ul class="flex flex-col gap-gutter-sm">
+            <li>
+              <a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline hover:border-secondary dark:hover:border-dark-secondary-text transition-colors">
+                <div>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary dark:text-dark-on-surface">National Portal of India (India.gov.in)</p>
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Central gateway to Indian government services</p>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-secondary dark:text-dark-secondary-text shrink-0" aria-hidden="true"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.myscheme.gov.in/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline hover:border-secondary dark:hover:border-dark-secondary-text transition-colors">
+                <div>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary dark:text-dark-on-surface">myScheme Portal</p>
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">National platform for government schemes</p>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-secondary dark:text-dark-secondary-text shrink-0" aria-hidden="true"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline hover:border-secondary dark:hover:border-dark-secondary-text transition-colors">
+                <div>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary dark:text-dark-on-surface">DigiLocker</p>
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Digital document wallet for verified certificates</p>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-secondary dark:text-dark-secondary-text shrink-0" aria-hidden="true"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://web.umang.gov.in/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline hover:border-secondary dark:hover:border-dark-secondary-text transition-colors">
+                <div>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary dark:text-dark-on-surface">UMANG</p>
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Unified Mobile Application for New-age Governance</p>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-secondary dark:text-dark-secondary-text shrink-0" aria-hidden="true"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-section bg-surface-subtle dark:bg-dark-surface-subtle">
+      <div class="max-w-4xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="text-center">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary dark:text-dark-on-surface">Frequently Asked Questions</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Clear answers about how SchemeSaathi works and what it provides.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <details class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-md" open>
+            <summary class="font-title text-title-md text-primary dark:text-dark-on-surface cursor-pointer list-none flex items-center justify-between">
+              <span>Is SchemeSaathi a government website?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-on-surface-muted dark:text-dark-on-surface-muted shrink-0" aria-hidden="true"></i>
+            </summary>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-gutter-sm">No. SchemeSaathi is an independent hackathon prototype created to help citizens discover schemes more easily. It is not affiliated with or operated by the Government of India.</p>
+          </details>
+          <details class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-md">
+            <summary class="font-title text-title-md text-primary dark:text-dark-on-surface cursor-pointer list-none flex items-center justify-between">
+              <span>How are schemes recommended?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-on-surface-muted dark:text-dark-on-surface-muted shrink-0" aria-hidden="true"></i>
+            </summary>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-gutter-sm">Recommendations are matched against the profile attributes you enter—such as state, age, occupation, education, and family income—compared with published scheme eligibility rules.</p>
+          </details>
+          <details class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-md">
+            <summary class="font-title text-title-md text-primary dark:text-dark-on-surface cursor-pointer list-none flex items-center justify-between">
+              <span>Are recommendations official approvals?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-on-surface-muted dark:text-dark-on-surface-muted shrink-0" aria-hidden="true"></i>
+            </summary>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-gutter-sm">No. All recommendations and eligibility checks are informational guidance only. Final eligibility and application approval are determined solely by the relevant government authorities.</p>
+          </details>
+          <details class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-md">
+            <summary class="font-title text-title-md text-primary dark:text-dark-on-surface cursor-pointer list-none flex items-center justify-between">
+              <span>What documents are required?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-on-surface-muted dark:text-dark-on-surface-muted shrink-0" aria-hidden="true"></i>
+            </summary>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-gutter-sm">Commonly required documents include identity proof, address proof, income certificate, bank passbook, and category or education certificates depending on the scheme. Use our Document Checklist page to prepare.</p>
+          </details>
+          <details class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-md">
+            <summary class="font-title text-title-md text-primary dark:text-dark-on-surface cursor-pointer list-none flex items-center justify-between">
+              <span>Can I use the platform in Hindi or Marathi?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-on-surface-muted dark:text-dark-on-surface-muted shrink-0" aria-hidden="true"></i>
+            </summary>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-gutter-sm">Yes. Use the language selector in the top utility bar or inside the SchemeSaathi AI Assistant to switch between English, हिंदी (Hindi), and मराठी (Marathi).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Civic Footer -->
+  <footer id="footer" class="bg-primary dark:bg-dark-surface text-on-primary dark:text-dark-on-surface border-t-4 border-accent">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-headline text-headline-sm text-on-primary dark:text-dark-on-surface">SchemeSaathi</span>
+        <p class="text-body-sm text-primary-container dark:text-dark-on-surface-muted">AI-Powered Government Scheme Discovery Platform helping Indian citizens find eligible benefits and prepare applications.</p>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-on-primary dark:text-dark-on-surface mb-gutter-sm">Platform</h3>
+        <ul class="flex flex-col gap-2 text-body-sm text-primary-container dark:text-dark-on-surface-muted">
+          <li><a href="../scheme-finder/PersonalisedSchemeFinder.html" class="hover:underline">Personalised Scheme Finder</a></li>
+          <li><a href="../recommendations/RecommendationDashboard.html" class="hover:underline">Recommendation Dashboard</a></li>
+          <li><a href="../eligibility-checker/EligibilityChecker.html" class="hover:underline">Eligibility Checker</a></li>
+          <li><a href="../document-checklist/DocumentChecklist.html" class="hover:underline">Document Checklist</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-on-primary dark:text-dark-on-surface mb-gutter-sm">Support &amp; Policies</h3>
+        <ul class="flex flex-col gap-2 text-body-sm text-primary-container dark:text-dark-on-surface-muted">
+          <li><a href="#why-schemesaathi" class="hover:underline">About SchemeSaathi</a></li>
+          <li><a href="#faq" class="hover:underline">Help Centre &amp; FAQ</a></li>
+          <li><a href="#footer" class="hover:underline">Contact Us</a></li>
+          <li><a href="#footer" class="hover:underline">Privacy Policy &amp; Terms</a></li>
+          <li><a href="#footer" class="hover:underline">Accessibility &amp; Feedback</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-on-primary dark:text-dark-on-surface mb-gutter-sm">Official Resources</h3>
+        <ul class="flex flex-col gap-2 text-body-sm text-primary-container dark:text-dark-on-surface-muted">
+          <li><a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer" class="hover:underline">India.gov.in</a></li>
+          <li><a href="https://www.myscheme.gov.in/" target="_blank" rel="noopener noreferrer" class="hover:underline">myScheme.gov.in</a></li>
+          <li><a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener noreferrer" class="hover:underline">DigiLocker</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-on-primary-container dark:bg-dark-surface-subtle border-t border-secondary dark:border-dark-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-body-sm text-primary-container dark:text-dark-on-surface-muted">
+        <p>SchemeSaathi is an independent informational platform prototype. It is not affiliated with or operated by the Government of India. Final eligibility and application approval are determined by the relevant government authorities.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating SchemeSaathi AI Assistant -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-gutter-sm">
+    <!-- Chat Window -->
+    <div id="chatbot-panel" hidden class="w-80 sm:w-96 bg-surface dark:bg-dark-surface border border-outline-strong dark:border-dark-outline-strong rounded-lg shadow-lg flex flex-col overflow-hidden">
+      <div class="bg-primary dark:bg-dark-surface-container text-on-primary dark:text-dark-on-surface px-gutter-md py-3 flex items-center justify-between border-b-2 border-accent">
+        <div class="flex items-center gap-2">
+          <i data-lucide="bot" class="w-5 h-5 text-accent" aria-hidden="true"></i>
+          <div>
+            <p class="font-title text-title-md text-on-primary dark:text-dark-on-surface">SchemeSaathi AI Assistant</p>
+            <p class="text-label-sm text-primary-container dark:text-dark-on-surface-muted">Verified scheme guidance</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1">
+          <select id="chat-lang" aria-label="Chatbot language" class="bg-secondary dark:bg-dark-secondary text-on-secondary text-label-sm rounded px-1.5 py-0.5 border-0 focus:ring-1 focus:ring-accent">
+            <option value="en">EN</option>
+            <option value="hi">हिं</option>
+            <option value="mr">मर</option>
+          </select>
+          <button type="button" onclick="clearChat()" title="Clear conversation" aria-label="Clear conversation" class="p-1.5 rounded hover:bg-secondary dark:hover:bg-dark-primary text-on-primary dark:text-dark-on-surface">
+            <i data-lucide="trash-2" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+          <button type="button" onclick="toggleChat()" aria-label="Close assistant" class="p-1.5 rounded hover:bg-secondary dark:hover:bg-dark-primary text-on-primary dark:text-dark-on-surface">
+            <i data-lucide="x" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Messages -->
+      <div id="chat-messages" class="p-gutter-md h-72 overflow-y-auto bg-surface-subtle dark:bg-dark-surface-subtle flex flex-col gap-gutter-sm">
+        <div class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-3 text-body-sm text-on-surface dark:text-dark-on-surface self-start max-w-[90%]">
+          Namaste! I can help you discover government schemes, understand eligibility requirements and find application guidance.
+        </div>
+      </div>
+
+      <!-- Typing Indicator -->
+      <div id="chat-typing" hidden class="px-gutter-md py-1.5 bg-surface-subtle dark:bg-dark-surface-subtle text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">
+        SchemeSaathi Assistant is checking verified scheme records...
+      </div>
+
+      <!-- Suggested Prompts -->
+      <div class="px-gutter-md py-2 bg-surface dark:bg-dark-surface border-t border-outline dark:border-dark-outline flex flex-wrap gap-1.5">
+        <button type="button" onclick="askSuggested(&#39;Which scholarships are available for students?&#39;)" class="px-2 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container text-label-sm hover:bg-primary-container dark:hover:bg-dark-primary-container">Student scholarships?</button>
+        <button type="button" onclick="askSuggested(&#39;What schemes are available for farmers?&#39;)" class="px-2 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container text-label-sm hover:bg-primary-container dark:hover:bg-dark-primary-container">Farmer schemes?</button>
+        <button type="button" onclick="askSuggested(&#39;What documents are required?&#39;)" class="px-2 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container text-label-sm hover:bg-primary-container dark:hover:bg-dark-primary-container">Required documents?</button>
+        <button type="button" onclick="askSuggested(&#39;Are there schemes available in Maharashtra?&#39;)" class="px-2 py-1 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container text-label-sm hover:bg-primary-container dark:hover:bg-dark-primary-container">Maharashtra schemes?</button>
+      </div>
+
+      <!-- Input -->
+      <form onsubmit="sendChatMessage(event)" class="p-2 bg-surface dark:bg-dark-surface border-t border-outline dark:border-dark-outline flex items-center gap-2">
+        <input id="chat-input" type="text" placeholder="Ask about schemes or eligibility..." class="flex-1 rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <button type="submit" aria-label="Send message" class="p-2 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary">
+          <i data-lucide="send" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+      </form>
+    </div>
+
+    <!-- Floating Trigger Button -->
+    <button type="button" onclick="toggleChat()" aria-label="Open SchemeSaathi AI Assistant" class="inline-flex items-center gap-2 px-gutter-md py-3 rounded-full bg-primary dark:bg-dark-primary text-on-primary border-2 border-accent shadow-md hover:bg-secondary dark:hover:bg-dark-secondary transition-colors duration-state-change cursor-pointer">
+      <i data-lucide="message-square-text" class="w-5 h-5 text-accent" aria-hidden="true"></i>
+      <span class="font-label text-label-lg">AI Assistant</span>
+    </button>
+  </div>
+
+  <script>
+    const MOCK_SCHEMES = [
+      {
+        id: 'pm-kisan',
+        name: 'PM-KISAN Samman Nidhi',
+        department: 'Ministry of Agriculture & Farmers Welfare',
+        category: 'Agriculture & Farmers',
+        state: 'All India',
+        age: '26-59',
+        occupation: 'Farmer',
+        income: 'No Limit',
+        education: 'Any',
+        benefit: '₹6,000/year in 3 equal instalments',
+        desc: 'Direct income support to landholding farmer families across India to support agricultural inputs and household needs.',
+        tags: ['Farmer', 'Agriculture'],
+        verified: '15 Dec 2026'
+      },
+      {
+        id: 'nsp-post-matric',
+        name: 'Post-Matric Scholarship for Students',
+        department: 'Ministry of Social Justice & Empowerment',
+        category: 'Education & Scholarships',
+        state: 'All India',
+        age: '18-25',
+        occupation: 'Student',
+        income: 'Up to 2.5L',
+        education: 'Class 10+',
+        benefit: 'Full tuition fee + maintenance allowance',
+        desc: 'Financial assistance for students pursuing post-matriculation or post-secondary education from recognised institutions.',
+        tags: ['Scholarship', 'Student'],
+        verified: '12 Dec 2026'
+      },
+      {
+        id: 'majhi-ladki-bahin',
+        name: 'Mukhyamantri Majhi Ladki Bahin Yojana',
+        department: 'Women & Child Development Dept, Maharashtra',
+        category: 'Women & Child Welfare',
+        state: 'Maharashtra',
+        age: '26-59',
+        occupation: 'Self-employed',
+        income: 'Up to 2.5L',
+        education: 'Any',
+        benefit: '₹1,500/month direct bank transfer',
+        desc: 'Monthly financial support for eligible women residents of Maharashtra aged 21 to 65 to promote economic independence.',
+        tags: ['Women', 'Maharashtra'],
+        verified: '18 Dec 2026'
+      },
+      {
+        id: 'pm-jan-arogya',
+        name: 'Ayushman Bharat PM-JAY',
+        department: 'Ministry of Health & Family Welfare',
+        category: 'Healthcare',
+        state: 'All India',
+        age: '60+',
+        occupation: 'Senior Citizen',
+        income: 'Up to 2.5L',
+        education: 'Any',
+        benefit: '₹5 Lakh health cover per family/year',
+        desc: 'Cashless secondary and tertiary care hospitalisation coverage at empanelled public and private hospitals.',
+        tags: ['Health', 'Senior'],
+        verified: '10 Dec 2026'
+      },
+      {
+        id: 'pmkvy-skill',
+        name: 'Pradhan Mantri Kaushal Vikas Yojana 4.0',
+        department: 'Ministry of Skill Development & Entrepreneurship',
+        category: 'Employment & Skill Development',
+        state: 'All India',
+        age: '18-25',
+        occupation: 'Student',
+        income: 'Up to 8L',
+        education: 'Class 10+',
+        benefit: 'Free certified skill training & placement',
+        desc: 'Industry-aligned short-term training and certification to improve youth employability across emerging sectors.',
+        tags: ['Employment', 'Skill'],
+        verified: '08 Dec 2026'
+      },
+      {
+        id: 'pm-mudra',
+        name: 'Pradhan Mantri Mudra Yojana (PMMY)',
+        department: 'Ministry of Finance',
+        category: 'Business & Entrepreneurship',
+        state: 'All India',
+        age: '26-59',
+        occupation: 'Self-employed',
+        income: 'No Limit',
+        education: 'Any',
+        benefit: 'Collateral-free micro loans up to ₹10 Lakh',
+        desc: 'Affordable credit for non-corporate, non-farm small and micro enterprises across manufacturing, trading, and services.',
+        tags: ['Business', 'Employment'],
+        verified: '14 Dec 2026'
+      }
+    ];
+
+    const I18N = {
+      en: {
+        badge: 'AI-POWERED GOVERNMENT SCHEME DISCOVERY',
+        title: 'Government Benefits Made Simple for Every Citizen.',
+        desc: 'Discover government schemes that match your profile. Check your eligibility, understand required documents and get guided through the application process – all in one place.',
+        cta1: 'Find My Schemes',
+        cta2: 'Explore All Schemes',
+        searchTitle: 'Find the Right Government Scheme for You'
+      },
+      hi: {
+        badge: 'एआई-संचालित सरकारी योजना खोज मंच',
+        title: 'हर नागरिक के लिए सरकारी लाभ अब आसान।',
+        desc: 'अपनी प्रोफ़ाइल के अनुसार सरकारी योजनाएं खोजें, पात्रता जांचें, आवश्यक दस्तावेज़ समझें और आवेदन प्रक्रिया में मार्गदर्शन प्राप्त करें।',
+        cta1: 'मेरी योजनाएं खोजें',
+        cta2: 'सभी योजनाएं देखें',
+        searchTitle: 'अपने लिए सही सरकारी योजना खोजें'
+      },
+      mr: {
+        badge: 'एआय-आधारित सरकारी योजना शोध व्यासपीठ',
+        title: 'प्रत्येक नागरिकासाठी सरकारी लाभ आता सोपे.',
+        desc: 'तुमच्या प्रोफाइलनुसार सरकारी योजना शोधा, पात्रता तपासा, आवश्यक कागदपत्रे समजून घ्या आणि अर्ज प्रक्रियेचे मार्गदर्शन मिळवा.',
+        cta1: 'माझ्या योजना शोधा',
+        cta2: 'सर्व योजना पहा',
+        searchTitle: 'तुमच्यासाठी योग्य सरकारी योजना शोधा'
+      }
+    };
+
+    function switchLanguage(lang) {
+      const t = I18N[lang] || I18N.en;
+      document.getElementById('i18n-hero-badge').textContent = t.badge;
+      document.getElementById('i18n-hero-title').textContent = t.title;
+      document.getElementById('i18n-hero-desc').textContent = t.desc;
+      document.getElementById('i18n-hero-cta1').textContent = t.cta1;
+      document.getElementById('i18n-hero-cta2').textContent = t.cta2;
+      document.getElementById('i18n-search-title').textContent = t.searchTitle;
+    }
+
+    let currentScale = 100;
+    function adjustFontSize(delta) {
+      if (delta === 0) currentScale = 100;
+      else currentScale = Math.min(120, Math.max(85, currentScale + delta * 10));
+      document.documentElement.style.fontSize = currentScale + '%';
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const isHidden = menu.hasAttribute('hidden');
+      if (isHidden) {
+        menu.removeAttribute('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        menu.setAttribute('hidden', '');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    function applyTagFilter(tag) {
+      document.getElementById('search-input').value = tag;
+      filterSchemes();
+    }
+
+    function selectCategory(category) {
+      document.getElementById('filter-category').value = category;
+      filterSchemes();
+      document.getElementById('scheme-search').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetFilters() {
+      document.getElementById('search-input').value = '';
+      document.getElementById('filter-state').value = '';
+      document.getElementById('filter-age').value = '';
+      document.getElementById('filter-occupation').value = '';
+      document.getElementById('filter-income').value = '';
+      document.getElementById('filter-education').value = '';
+      document.getElementById('filter-category').value = '';
+      filterSchemes();
+    }
+
+    function filterSchemes() {
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const state = document.getElementById('filter-state').value;
+      const age = document.getElementById('filter-age').value;
+      const occ = document.getElementById('filter-occupation').value;
+      const inc = document.getElementById('filter-income').value;
+      const edu = document.getElementById('filter-education').value;
+      const cat = document.getElementById('filter-category').value;
+
+      const filtered = MOCK_SCHEMES.filter(s => {
+        const matchQ = !q || s.name.toLowerCase().includes(q) || s.desc.toLowerCase().includes(q) || s.category.toLowerCase().includes(q) || s.tags.some(t => t.toLowerCase().includes(q));
+        const matchState = !state || s.state === state || s.state === 'All India';
+        const matchAge = !age || s.age === age;
+        const matchOcc = !occ || s.occupation === occ;
+        const matchInc = !inc || s.income === inc;
+        const matchEdu = !edu || s.education === edu;
+        const matchCat = !cat || s.category === cat;
+        return matchQ && matchState && matchAge && matchOcc && matchInc && matchEdu && matchCat;
+      });
+
+      const grid = document.getElementById('scheme-results-grid');
+      const countEl = document.getElementById('results-count');
+      countEl.textContent = `Showing ${filtered.length} verified scheme${filtered.length === 1 ? '' : 's'}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-xl text-center"><p class="font-title text-title-md text-primary dark:text-dark-on-surface">No matching schemes found</p><p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Try clearing one or more filters or use the Personalised Scheme Finder.</p></div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(s => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">${s.category}</span>
+              <span class="text-label-sm font-label text-on-surface-muted dark:text-dark-on-surface-muted">${s.state}</span>
+            </div>
+            <h3 class="font-title text-title-lg text-primary dark:text-dark-on-surface">${s.name}</h3>
+            <p class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">${s.department}</p>
+            <p class="text-body-md text-on-surface dark:text-dark-on-surface">${s.desc}</p>
+            <div class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface border border-outline dark:border-dark-outline text-body-sm text-primary dark:text-dark-on-surface font-label">
+              Benefit: ${s.benefit}
+            </div>
+          </div>
+          <footer class="pt-gutter-sm border-t border-outline dark:border-dark-outline flex items-center justify-between gap-2">
+            <a href="../scheme-details/SchemeDetails.html?scheme=${s.id}" class="inline-flex items-center justify-center px-3 py-2 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-md transition-colors">View Details</a>
+            <a href="../eligibility-checker/EligibilityChecker.html?scheme=${s.id}" class="inline-flex items-center justify-center px-3 py-2 rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container font-label text-label-md transition-colors">Check Eligibility</a>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function toggleChat() {
+      const panel = document.getElementById('chatbot-panel');
+      if (panel.hasAttribute('hidden')) panel.removeAttribute('hidden');
+      else panel.setAttribute('hidden', '');
+    }
+
+    function clearChat() {
+      document.getElementById('chat-messages').innerHTML = `
+        <div class="bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-3 text-body-sm text-on-surface dark:text-dark-on-surface self-start max-w-[90%]">
+          Namaste! I can help you discover government schemes, understand eligibility requirements and find application guidance.
+        </div>`;
+    }
+
+    function askSuggested(text) {
+      document.getElementById('chat-input').value = text;
+      sendChatMessage(new Event('submit'));
+    }
+
+    function sendChatMessage(e) {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const msg = input.value.trim();
+      if (!msg) return;
+      const box = document.getElementById('chat-messages');
+      const typing = document.getElementById('chat-typing');
+
+      const userBubble = document.createElement('div');
+      userBubble.className = 'bg-secondary dark:bg-dark-secondary text-on-secondary rounded-md p-3 text-body-sm self-end max-w-[85%]';
+      userBubble.textContent = msg;
+      box.appendChild(userBubble);
+      input.value = '';
+      box.scrollTop = box.scrollHeight;
+
+      typing.removeAttribute('hidden');
+      setTimeout(() => {
+        typing.setAttribute('hidden', '');
+        const botBubble = document.createElement('div');
+        botBubble.className = 'bg-surface dark:bg-dark-surface-container border border-outline dark:border-dark-outline rounded-md p-3 text-body-sm text-on-surface dark:text-dark-on-surface self-start max-w-[90%]';
+        const lower = msg.toLowerCase();
+        if (lower.includes('scholarship') || lower.includes('student')) {
+          botBubble.innerHTML = 'Based on verified records, students can explore the <strong>Post-Matric Scholarship</strong> (full tuition + maintenance for family income up to ₹2.5L) and <strong>PMKVY 4.0</strong> skill training. Use the Eligibility Checker to verify your criteria.';
+        } else if (lower.includes('farmer')) {
+          botBubble.innerHTML = 'Farmers may qualify for <strong>PM-KISAN Samman Nidhi</strong> (₹6,000/year in 3 instalments) and <strong>PM Fasal Bima Yojana</strong>. Please verify landholding records on the official portal.';
+        } else if (lower.includes('document')) {
+          botBubble.innerHTML = 'Typical documents include Aadhaar/Identity proof, Address proof, Income certificate, Bank passbook, and scheme-specific certificates. Visit our <strong>Document Checklist</strong> page to prepare.';
+        } else if (lower.includes('maharashtra')) {
+          botBubble.innerHTML = 'In Maharashtra, verified state schemes include <strong>Mukhyamantri Majhi Ladki Bahin Yojana</strong> (₹1,500/month) and MahaDBT Post-Matric Scholarships.';
+        } else {
+          botBubble.innerHTML = 'I can check verified schemes for you. Try completing the <strong>Personalised Scheme Finder</strong> to see schemes matched to your state, age, occupation, and income.';
+        }
+        box.appendChild(botBubble);
+        box.scrollTop = box.scrollHeight;
+      }, 450);
+    }
+
+    function updateThemeAria() {
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const isDark = document.documentElement.classList.contains('dark');
+      btn.setAttribute('aria-label', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('schemesaathi_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      updateThemeAria();
+      return isDark;
+    }
+
+    let themeToastTimer = null;
+    function toggleThemeWithFeedback(e) {
+      if (e) e.stopPropagation();
+      const isDark = toggleTheme();
+      closeAllPopups();
+      const toast = document.getElementById('popup-theme-toast');
+      const textEl = document.getElementById('theme-toast-text');
+      if (toast && textEl) {
+        textEl.textContent = isDark ? 'Switched to Dark Mode' : 'Switched to Light Mode';
+        toast.removeAttribute('hidden');
+        clearTimeout(themeToastTimer);
+        themeToastTimer = setTimeout(() => toast.setAttribute('hidden', ''), 2500);
+      }
+    }
+
+    function setThemeMode(mode) {
+      const isDark = mode === 'dark';
+      document.documentElement.classList.toggle('dark', isDark);
+      try { localStorage.setItem('schemesaathi_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      updateThemeAria();
+    }
+
+    function closeAllPopups() {
+      document.querySelectorAll('.ss-popup').forEach(el => el.setAttribute('hidden', ''));
+      document.querySelectorAll('[data-popup-trigger]').forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+    }
+
+    function togglePopup(id, e) {
+      if (e) e.stopPropagation();
+      const target = document.getElementById(id);
+      if (!target) return;
+      const wasHidden = target.hasAttribute('hidden');
+      closeAllPopups();
+      if (wasHidden) {
+        target.removeAttribute('hidden');
+        const trigger = document.querySelector(`[data-popup-trigger="${id}"]`);
+        if (trigger) trigger.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    function markAllNotificationsRead() {
+      const badge = document.getElementById('notif-badge');
+      if (badge) badge.setAttribute('hidden', '');
+      document.querySelectorAll('.notif-dot').forEach(dot => dot.classList.add('opacity-30'));
+    }
+
+    function selectPopupLanguage(lang) {
+      try { localStorage.setItem('schemesaathi_lang', lang); } catch (e) {}
+      const select = document.getElementById('lang-select');
+      if (select) select.value = lang;
+      if (typeof switchLanguage === 'function') switchLanguage(lang);
+      document.querySelectorAll('.lang-opt-btn').forEach(btn => {
+        const active = btn.getAttribute('data-lang-opt') === lang;
+        const check = btn.querySelector('.lang-check');
+        if (check) check.classList.toggle('hidden', !active);
+        btn.classList.toggle('bg-secondary-container', active);
+        btn.classList.toggle('dark:bg-dark-secondary-container', active);
+        btn.classList.toggle('text-secondary', active);
+        btn.classList.toggle('dark:text-dark-on-secondary-container', active);
+      });
+      closeAllPopups();
+    }
+
+    const HERO_CARD_INFO = {
+      schemes: {
+        title: '12 Personalised Scheme Matches',
+        desc: 'Matched using your state, age, occupation, and income profile from verified central and state portals.',
+        link: '../recommendations/RecommendationDashboard.html'
+      },
+      eligibility: {
+        title: 'Transparent Rule-by-Rule Check',
+        desc: 'See exactly which criteria you pass and why, with zero guesswork before applying.',
+        link: '../eligibility-checker/EligibilityChecker.html'
+      },
+      documents: {
+        title: 'Ready-to-Apply Document Checklist',
+        desc: 'Track Aadhaar, income, domicile, and category certificates in one place.',
+        link: '../document-checklist/DocumentChecklist.html'
+      }
+    };
+
+    function openHeroCardPopup(key, e) {
+      if (e) e.stopPropagation();
+      const info = HERO_CARD_INFO[key];
+      const pop = document.getElementById('hero-card-popover');
+      if (!info || !pop) return;
+      closeAllPopups();
+      document.getElementById('hero-popover-title').textContent = info.title;
+      document.getElementById('hero-popover-desc').textContent = info.desc;
+      document.getElementById('hero-popover-link').setAttribute('href', info.link);
+      pop.removeAttribute('hidden');
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.ss-popup') && !e.target.closest('[data-popup-trigger]')) {
+        closeAllPopups();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeAllPopups();
+        const chat = document.getElementById('chatbot-panel');
+        if (chat && !chat.hasAttribute('hidden')) chat.setAttribute('hidden', '');
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      filterSchemes();
+      updateThemeAria();
+      try {
+        const savedLang = localStorage.getItem('schemesaathi_lang');
+        if (savedLang) selectPopupLanguage(savedLang);
+      } catch (e) {}
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+
+
+</body></html>

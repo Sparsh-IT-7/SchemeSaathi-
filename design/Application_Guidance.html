@@ -1,0 +1,478 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Guidance — SchemeSaathi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d10bc358cec6ed40===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#123B65',
+        'on-primary-navy': '#FFFFFF',
+        'government-blue': '#1769AA',
+        'on-government-blue': '#FFFFFF',
+        'saffron': '#F59A23',
+        'on-saffron': '#123B65',
+        'white': '#FFFFFF',
+        'light-background': '#F4F7FA',
+        'dark-text': '#263445',
+        'success-green': '#21865B',
+        'on-success-green': '#FFFFFF',
+        'border-grey': '#DCE3EA',
+        'primary': '#123B65',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E4FF',
+        'on-primary-container': '#001C38',
+        'secondary': '#1769AA',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E9F1FF',
+        'on-secondary-container': '#001D36',
+        'accent': '#F59A23',
+        'on-accent': '#123B65',
+        'accent-container': '#FFEEE0',
+        'on-accent-container': '#2C1700',
+        'surface': '#FFFFFF',
+        'on-surface': '#263445',
+        'surface-subtle': '#F4F7FA',
+        'surface-container': '#EDF1FA',
+        'on-surface-muted': '#515F72',
+        'outline': '#DCE3EA',
+        'outline-strong': '#B9C8DD',
+        'success': '#21865B',
+        'on-success': '#FFFFFF',
+        'success-container': '#BFFFD9',
+        'on-success-container': '#002112',
+        'warning': '#895100',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDCBC',
+        'on-warning-container': '#2C1700',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'dark-primary': '#1D4E89',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#172A46',
+        'dark-on-primary-container': '#BFDBFE',
+        'dark-secondary': '#1E64A8',
+        'dark-on-secondary': '#FFFFFF',
+        'dark-secondary-text': '#60A5FA',
+        'dark-secondary-container': '#172554',
+        'dark-on-secondary-container': '#DBEAFE',
+        'dark-accent': '#F59A23',
+        'dark-on-accent': '#0F172A',
+        'dark-accent-container': '#422006',
+        'dark-on-accent-container': '#FDE68A',
+        'dark-surface': '#0F172A',
+        'dark-on-surface': '#E2E8F0',
+        'dark-surface-subtle': '#0B1120',
+        'dark-surface-container': '#1E293B',
+        'dark-on-surface-muted': '#94A3B8',
+        'dark-outline': '#293548',
+        'dark-outline-strong': '#3E4E68',
+        'dark-success': '#15803D',
+        'dark-on-success': '#FFFFFF',
+        'dark-success-text': '#34D399',
+        'dark-success-container': '#064E3B',
+        'dark-on-success-container': '#A7F3D0',
+        'dark-warning': '#D97706',
+        'dark-on-warning': '#2A2A2A',
+        'dark-warning-container': '#451A03',
+        'dark-on-warning-container': '#FDE68A',
+        'dark-error': '#DC2626',
+        'dark-on-error': '#FFFFFF',
+        'dark-error-container': '#450A0A',
+        'dark-on-error-container': '#FECACA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    (function() {
+      try {
+        if (localStorage.getItem('schemesaathi_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', 'Noto Sans Devanagari', sans-serif; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-surface-subtle dark:bg-dark-surface-subtle text-on-surface dark:text-dark-on-surface flex flex-col transition-colors duration-state-change">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-primary dark:bg-dark-surface-container text-on-primary dark:text-dark-on-surface border-b border-secondary dark:border-dark-outline">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <a href="#main-content" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline">Skip to Main Content</a>
+        <span class="text-outline-strong dark:text-dark-outline-strong hidden sm:inline" aria-hidden="true">|</span>
+        <a href="#footer" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline hidden sm:inline">Accessibility</a>
+        <a href="#footer" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline hidden md:inline">Contact Us</a>
+        <a href="../homepage/SchemeSaathiHomepage.html#faq" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline hidden md:inline">Help Centre</a>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <div class="flex items-center gap-1 border-r border-secondary dark:border-dark-outline pr-gutter-sm" role="group" aria-label="Text size controls">
+          <button type="button" onclick="adjustFontSize(-1)" class="px-1.5 py-0.5 rounded-sm hover:bg-secondary dark:hover:bg-dark-primary text-on-primary dark:text-dark-on-surface font-label text-label-md">A-</button>
+          <button type="button" onclick="adjustFontSize(0)" class="px-1.5 py-0.5 rounded-sm bg-secondary dark:bg-dark-primary text-on-secondary font-label text-label-md">A</button>
+          <button type="button" onclick="adjustFontSize(1)" class="px-1.5 py-0.5 rounded-sm hover:bg-secondary dark:hover:bg-dark-primary text-on-primary dark:text-dark-on-surface font-label text-label-md">A+</button>
+        </div>
+        <div class="flex items-center gap-1">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-accent" aria-hidden="true"></i>
+          <select aria-label="Select Language" class="bg-primary dark:bg-dark-surface-container text-on-primary dark:text-dark-on-surface border-0 py-0 pl-1 pr-6 text-label-md font-label focus:ring-1 focus:ring-accent rounded-sm cursor-pointer">
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+            <option value="mr">मराठी</option>
+          </select>
+        </div>
+        <span class="text-outline-strong dark:text-dark-outline-strong hidden sm:inline" aria-hidden="true">|</span>
+        <a href="../auth/Authentication.html" class="font-label text-label-md text-on-primary dark:text-dark-on-surface hover:underline hidden sm:inline">Sign In</a>
+        <a href="../auth/Authentication.html?tab=register" class="font-label text-label-md text-accent hover:underline hidden sm:inline">Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header & Navigation -->
+  <header class="bg-surface dark:bg-dark-surface border-b border-outline dark:border-dark-outline sticky top-0 z-40 transition-colors duration-state-change">
+    <div class="h-1 bg-accent w-full"></div>
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-3 flex items-center justify-between gap-2 sm:gap-gutter-md">
+      <a href="../homepage/SchemeSaathiHomepage.html" class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+          <rect width="42" height="42" rx="10" fill="#123B65"></rect>
+          <path d="M21 8L32 13V21C32 27.6 27.3 33.4 21 35C14.7 33.4 10 27.6 10 21V13L21 8Z" fill="#1769AA" stroke="#FFFFFF" stroke-width="1.5"></path>
+          <circle cx="21" cy="18" r="3.5" fill="#F59A23"></circle>
+          <path d="M15.5 27.5C16.8 24.8 18.7 23.5 21 23.5C23.3 23.5 25.2 24.8 26.5 27.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-headline-sm text-primary dark:text-dark-on-surface truncate">SchemeSaathi</span>
+          <span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted truncate">Your Gateway to Government Benefits.</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-md">
+        <a href="../homepage/SchemeSaathiHomepage.html" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text">Home</a>
+        <a href="../scheme-finder/PersonalisedSchemeFinder.html" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text">Find Schemes</a>
+        <a href="../homepage/SchemeSaathiHomepage.html#categories" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text">Categories</a>
+        <a href="../recommendations/RecommendationDashboard.html" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text">Recommendations</a>
+        <a href="../eligibility-checker/EligibilityChecker.html" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text">Eligibility Checker</a>
+        <a href="../document-checklist/DocumentChecklist.html" class="font-label text-label-lg text-on-surface dark:text-dark-on-surface hover:text-secondary dark:hover:text-dark-secondary-text">Document Checklist</a>
+        <a href="../application-guidance/ApplicationGuidance.html" class="font-label text-label-lg text-secondary dark:text-dark-secondary-text border-b-2 border-accent pb-1">Application Guide</a>
+      </nav>
+
+      <div id="header-actions-bar" class="flex items-center gap-1 sm:gap-1.5 shrink-0 relative">
+        <button type="button" data-popup-trigger="popup-notifications" onclick="togglePopup(&#39;popup-notifications&#39;, event)" aria-label="Notifications" aria-expanded="false" aria-controls="popup-notifications" title="Notifications" class="relative inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="bell" class="w-4 h-4" aria-hidden="true"></i>
+          <span id="notif-badge" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-accent text-on-accent font-label text-[10px] leading-none inline-flex items-center justify-center">3</span>
+        </button>
+        <button type="button" data-popup-trigger="popup-language" onclick="togglePopup(&#39;popup-language&#39;, event)" aria-label="Language options" aria-expanded="false" aria-controls="popup-language" title="Language" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="languages" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <button type="button" data-popup-trigger="popup-settings" onclick="togglePopup(&#39;popup-settings&#39;, event)" aria-label="Display settings" aria-expanded="false" aria-controls="popup-settings" title="Settings" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="settings" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <button type="button" data-popup-trigger="popup-help" onclick="togglePopup(&#39;popup-help&#39;, event)" aria-label="Help and support" aria-expanded="false" aria-controls="popup-help" title="Help" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="help-circle" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="theme-toggle-btn" onclick="toggleThemeWithFeedback(event)" aria-label="Switch to Dark Mode" title="Toggle Dark / Light Mode" class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden" aria-hidden="true"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block text-accent" aria-hidden="true"></i>
+        </button>
+        <button type="button" data-popup-trigger="popup-profile" onclick="togglePopup(&#39;popup-profile&#39;, event)" aria-label="Citizen profile" aria-expanded="false" aria-controls="popup-profile" title="Profile" class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-outline dark:border-dark-outline bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="user" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <div class="hidden xl:flex items-center gap-gutter-sm pl-1">
+          <a href="../auth/Authentication.html" class="inline-flex items-center justify-center px-3 py-2 rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface-container text-primary dark:text-dark-on-surface hover:bg-secondary-container dark:hover:bg-dark-primary-container font-label text-label-lg">Login</a>
+          <a href="../scheme-finder/PersonalisedSchemeFinder.html" class="inline-flex items-center justify-center px-3 py-2 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-lg">Get Started</a>
+        </div>
+        <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-outline dark:border-dark-outline text-primary dark:text-dark-on-surface">
+          <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+        </button>
+
+        <!-- Popups -->
+        <div id="popup-notifications" role="dialog" aria-label="Notifications" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Notifications</span><button type="button" onclick="markAllNotificationsRead()" class="font-label text-label-sm text-secondary dark:text-dark-secondary-text hover:underline cursor-pointer">Mark all read</button></div>
+          <div class="flex flex-col gap-2">
+            <a href="../scheme-details/SchemeDetails.html?scheme=post-matric" class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary flex items-start gap-2.5"><span class="notif-dot w-2 h-2 rounded-full bg-accent mt-1.5 shrink-0"></span><div class="flex flex-col gap-0.5 min-w-0"><span class="font-label text-label-md text-primary dark:text-dark-on-surface">Post-Matric Scholarship</span><span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Applications close on 31 Dec 2026</span></div></a>
+            <a href="../eligibility-checker/EligibilityChecker.html" class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary flex items-start gap-2.5"><span class="notif-dot w-2 h-2 rounded-full bg-accent mt-1.5 shrink-0"></span><div class="flex flex-col gap-0.5 min-w-0"><span class="font-label text-label-md text-primary dark:text-dark-on-surface">PM-KISAN 19th Instalment</span><span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">e-KYC verification window is open</span></div></a>
+            <a href="../document-checklist/DocumentChecklist.html" class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary flex items-start gap-2.5"><span class="notif-dot w-2 h-2 rounded-full bg-accent mt-1.5 shrink-0"></span><div class="flex flex-col gap-0.5 min-w-0"><span class="font-label text-label-md text-primary dark:text-dark-on-surface">Document Checklist</span><span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">3 of 5 certificates marked ready</span></div></a>
+          </div>
+          <a href="../citizen-dashboard/CitizenDashboard.html" class="text-center pt-2 border-t border-outline dark:border-dark-outline font-label text-label-md text-secondary dark:text-dark-secondary-text hover:underline">View all alerts</a>
+        </div>
+        <div id="popup-language" role="dialog" aria-label="Language Selector" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-64 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-2">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Select Language</span><button type="button" onclick="closeAllPopups()" aria-label="Close" class="text-on-surface-muted dark:text-dark-on-surface-muted"><i data-lucide="x" class="w-4 h-4"></i></button></div>
+          <button type="button" onclick="selectPopupLanguage(&#39;en&#39;)" data-lang-opt="en" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container font-label text-label-md cursor-pointer"><span>English</span><i data-lucide="check" class="w-4 h-4 lang-check"></i></button>
+          <button type="button" onclick="selectPopupLanguage(&#39;hi&#39;)" data-lang-opt="hi" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-md cursor-pointer"><span>हिंदी (Hindi)</span><i data-lucide="check" class="w-4 h-4 lang-check hidden"></i></button>
+          <button type="button" onclick="selectPopupLanguage(&#39;mr&#39;)" data-lang-opt="mr" class="lang-opt-btn flex items-center justify-between px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-md cursor-pointer"><span>मराठी (Marathi)</span><i data-lucide="check" class="w-4 h-4 lang-check hidden"></i></button>
+        </div>
+        <div id="popup-settings" role="dialog" aria-label="Display Settings" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Display &amp; Accessibility</span><button type="button" onclick="closeAllPopups()" aria-label="Close" class="text-on-surface-muted dark:text-dark-on-surface-muted"><i data-lucide="x" class="w-4 h-4"></i></button></div>
+          <div class="flex items-center justify-between"><span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Theme Mode</span><div class="inline-flex rounded border border-outline dark:border-dark-outline overflow-hidden"><button type="button" onclick="setThemeMode(&#39;light&#39;)" class="px-2.5 py-1 text-label-sm font-label bg-secondary-container dark:bg-dark-surface text-secondary dark:text-dark-on-surface-muted cursor-pointer">Light</button><button type="button" onclick="setThemeMode(&#39;dark&#39;)" class="px-2.5 py-1 text-label-sm font-label bg-surface dark:bg-dark-secondary text-on-surface-muted dark:text-on-secondary cursor-pointer">Dark</button></div></div>
+          <div class="flex items-center justify-between"><span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Text Size</span><div class="inline-flex items-center gap-1"><button type="button" onclick="adjustFontSize(-1)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface cursor-pointer">A-</button><button type="button" onclick="adjustFontSize(0)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface cursor-pointer">A</button><button type="button" onclick="adjustFontSize(1)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface cursor-pointer">A+</button></div></div>
+        </div>
+        <div id="popup-help" role="dialog" aria-label="Help and Support" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Citizen Help &amp; Support</span><button type="button" onclick="closeAllPopups()" aria-label="Close" class="text-on-surface-muted dark:text-dark-on-surface-muted"><i data-lucide="x" class="w-4 h-4"></i></button></div>
+          <div class="flex flex-col gap-1.5"><a href="../eligibility-checker/EligibilityChecker.html" class="px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">Check Scheme Eligibility</a><a href="../document-checklist/DocumentChecklist.html" class="px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">Required Document Checklist</a><a href="../application-guidance/ApplicationGuidance.html" class="px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">Step-by-Step Application Guide</a></div>
+          <div class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline text-body-sm"><p class="font-label text-label-md text-primary dark:text-dark-on-surface">Helpline: 1800-11-XXXX</p><p class="text-on-surface-muted dark:text-dark-on-surface-muted">Mon–Sat • 9:00 AM – 6:00 PM IST</p></div>
+        </div>
+        <div id="popup-profile" role="dialog" aria-label="Citizen Profile" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-3 pb-2.5 border-b border-outline dark:border-dark-outline"><span class="w-10 h-10 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container inline-flex items-center justify-center font-headline text-title-md shrink-0">AS</span><div class="min-w-0"><p class="font-title text-title-sm text-primary dark:text-dark-on-surface truncate">Aarav Sharma</p><p class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted truncate">Citizen • Pune, Maharashtra</p></div></div>
+          <div class="flex flex-col gap-1"><a href="../citizen-dashboard/CitizenDashboard.html" class="px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">Citizen Dashboard</a><a href="../recommendations/RecommendationDashboard.html" class="px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">My Recommendations (12)</a><a href="../admin-dashboard/AdminDashboard.html" class="px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">Admin Console</a></div>
+          <div class="pt-2 border-t border-outline dark:border-dark-outline flex gap-2"><a href="../auth/Authentication.html" class="flex-1 text-center py-1.5 rounded border border-outline-strong dark:border-dark-outline-strong text-primary dark:text-dark-on-surface font-label text-label-md">Sign In</a><a href="../auth/Authentication.html?tab=register" class="flex-1 text-center py-1.5 rounded bg-secondary dark:bg-dark-secondary text-on-secondary font-label text-label-md">Register</a></div>
+        </div>
+        <div id="popup-theme-toast" role="status" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-64 z-50 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-lg px-3 py-2.5 flex items-center justify-between gap-2"><span id="theme-toast-text" class="font-label text-label-md text-primary dark:text-dark-on-surface">Switched to Dark Mode</span><button type="button" onclick="togglePopup(&#39;popup-settings&#39;, event)" class="font-label text-label-sm text-secondary dark:text-dark-secondary-text hover:underline cursor-pointer">Settings</button></div>
+      </div>
+    </div>
+    <div id="mobile-menu" hidden class="lg:hidden bg-surface dark:bg-dark-surface border-t border-outline dark:border-dark-outline px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="../homepage/SchemeSaathiHomepage.html" class="px-3 py-2 rounded text-on-surface dark:text-dark-on-surface font-label text-label-lg">Home</a>
+      <a href="../scheme-finder/PersonalisedSchemeFinder.html" class="px-3 py-2 rounded text-on-surface dark:text-dark-on-surface font-label text-label-lg">Find Schemes</a>
+      <a href="../homepage/SchemeSaathiHomepage.html#categories" class="px-3 py-2 rounded text-on-surface dark:text-dark-on-surface font-label text-label-lg">Categories</a>
+      <a href="../recommendations/RecommendationDashboard.html" class="px-3 py-2 rounded text-on-surface dark:text-dark-on-surface font-label text-label-lg">Recommendations</a>
+      <a href="../eligibility-checker/EligibilityChecker.html" class="px-3 py-2 rounded text-on-surface dark:text-dark-on-surface font-label text-label-lg">Eligibility Checker</a>
+      <a href="../document-checklist/DocumentChecklist.html" class="px-3 py-2 rounded text-on-surface dark:text-dark-on-surface font-label text-label-lg">Document Checklist</a>
+      <a href="../application-guidance/ApplicationGuidance.html" class="px-3 py-2 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container font-label text-label-lg">Application Guide</a>
+      <div class="pt-gutter-sm border-t border-outline dark:border-dark-outline grid grid-cols-3 gap-gutter-sm sm:hidden">
+        <button type="button" onclick="toggleMobileMenu(); togglePopup(&#39;popup-language&#39;, event);" class="py-2 rounded border border-outline dark:border-dark-outline text-primary dark:text-dark-on-surface font-label text-label-sm">Language</button>
+        <button type="button" onclick="toggleMobileMenu(); togglePopup(&#39;popup-settings&#39;, event);" class="py-2 rounded border border-outline dark:border-dark-outline text-primary dark:text-dark-on-surface font-label text-label-sm">Settings</button>
+        <button type="button" onclick="toggleMobileMenu(); togglePopup(&#39;popup-help&#39;, event);" class="py-2 rounded border border-outline dark:border-dark-outline text-primary dark:text-dark-on-surface font-label text-label-sm">Help</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1 py-gutter-xl">
+    <div class="max-w-4xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-lg">
+
+      <div>
+        <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary dark:text-dark-on-surface">Step-by-Step Application Guidance</h1>
+        <p class="text-body-lg text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Follow these five steps to apply safely on the official government portal. SchemeSaathi never submits applications on your behalf.</p>
+      </div>
+
+      <!-- 5 Steps -->
+      <div class="flex flex-col gap-gutter-md">
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex items-start gap-gutter-md">
+          <span class="w-9 h-9 rounded-full bg-primary dark:bg-dark-primary text-on-primary inline-flex items-center justify-center font-label text-label-lg shrink-0">1</span>
+          <div>
+            <h2 class="font-title text-title-lg text-primary dark:text-dark-on-surface">Step 1: Review Eligibility</h2>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Confirm age, state domicile, income ceiling, and category rules using the Eligibility Checker and the official scheme notification.</p>
+          </div>
+        </div>
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex items-start gap-gutter-md">
+          <span class="w-9 h-9 rounded-full bg-secondary dark:bg-dark-secondary text-on-secondary inline-flex items-center justify-center font-label text-label-lg shrink-0">2</span>
+          <div>
+            <h2 class="font-title text-title-lg text-primary dark:text-dark-on-surface">Step 2: Prepare Documents</h2>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Keep scanned PDF/JPEG copies of Aadhaar, Income Certificate, Bank Passbook, and academic/land records ready as listed in the Document Checklist.</p>
+          </div>
+        </div>
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex items-start gap-gutter-md">
+          <span class="w-9 h-9 rounded-full bg-accent text-on-accent inline-flex items-center justify-center font-label text-label-lg shrink-0">3</span>
+          <div>
+            <h2 class="font-title text-title-lg text-primary dark:text-dark-on-surface">Step 3: Visit the Official Application Portal</h2>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Always verify the `.gov.in` or `.nic.in` domain before entering personal details or OTPs.</p>
+            <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 px-gutter-md py-2 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-md">
+              <span>Visit Official Portal (scholarships.gov.in)</span>
+              <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex items-start gap-gutter-md">
+          <span class="w-9 h-9 rounded-full bg-secondary dark:bg-dark-secondary text-on-secondary inline-flex items-center justify-center font-label text-label-lg shrink-0">4</span>
+          <div>
+            <h2 class="font-title text-title-lg text-primary dark:text-dark-on-surface">Step 4: Complete the Application</h2>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Fill in personal, bank, and institutional details carefully, upload clear document scans, and save the acknowledgement receipt.</p>
+          </div>
+        </div>
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex items-start gap-gutter-md">
+          <span class="w-9 h-9 rounded-full bg-success dark:bg-dark-success text-on-success inline-flex items-center justify-center font-label text-label-lg shrink-0">5</span>
+          <div>
+            <h2 class="font-title text-title-lg text-primary dark:text-dark-on-surface">Step 5: Track Application Status Officially</h2>
+            <p class="text-body-md text-on-surface-muted dark:text-dark-on-surface-muted mt-1">Use your official Application ID on the ministry portal to monitor institute, district, and DBT disbursement status.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Important Notice -->
+      <div role="note" class="bg-warning-container dark:bg-dark-warning-container border border-outline dark:border-dark-outline rounded-md p-gutter-md flex items-start gap-3">
+        <i data-lucide="alert-triangle" class="w-5 h-5 text-on-warning-container dark:text-dark-on-warning-container shrink-0 mt-0.5" aria-hidden="true"></i>
+        <p class="text-body-sm text-on-warning-container dark:text-dark-on-warning-container">
+          <strong>Important Notice:</strong> Government scheme applications are free or have nominal official portal fees. Do not share bank PINs or OTPs with unauthorised third-party agents.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer id="footer" class="bg-primary dark:bg-dark-surface text-on-primary dark:text-dark-on-surface border-t-4 border-accent mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-md text-body-sm text-primary-container dark:text-dark-on-surface-muted">
+      SchemeSaathi is an independent informational platform prototype. It is not affiliated with or operated by the Government of India.
+    </div>
+  </footer>
+
+  <script>
+    function adjustFontSize(delta) {
+      const root = document.documentElement;
+      const cur = parseFloat(root.style.fontSize) || 100;
+      root.style.fontSize = (delta === 0 ? 100 : Math.min(120, Math.max(85, cur + delta * 10))) + '%';
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu.hasAttribute('hidden')) menu.removeAttribute('hidden');
+      else menu.setAttribute('hidden', '');
+    }
+
+    function updateThemeAria() {
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const isDark = document.documentElement.classList.contains('dark');
+      btn.setAttribute('aria-label', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('schemesaathi_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      updateThemeAria();
+      return isDark;
+    }
+
+    let themeToastTimer;
+    function toggleThemeWithFeedback(e) {
+      if (e) e.stopPropagation();
+      const isDark = toggleTheme();
+      closeAllPopups();
+      const toast = document.getElementById('popup-theme-toast');
+      const textEl = document.getElementById('theme-toast-text');
+      if (toast && textEl) {
+        textEl.textContent = isDark ? 'Switched to Dark Mode' : 'Switched to Light Mode';
+        toast.removeAttribute('hidden');
+        clearTimeout(themeToastTimer);
+        themeToastTimer = setTimeout(() => toast.setAttribute('hidden', ''), 2500);
+      }
+    }
+
+    function setThemeMode(mode) {
+      const isDark = mode === 'dark';
+      document.documentElement.classList.toggle('dark', isDark);
+      try { localStorage.setItem('schemesaathi_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      updateThemeAria();
+    }
+
+    function closeAllPopups() {
+      document.querySelectorAll('.ss-popup').forEach(el => el.setAttribute('hidden', ''));
+      document.querySelectorAll('[data-popup-trigger]').forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+    }
+
+    function togglePopup(id, e) {
+      if (e) e.stopPropagation();
+      const target = document.getElementById(id);
+      if (!target) return;
+      const wasHidden = target.hasAttribute('hidden');
+      closeAllPopups();
+      if (wasHidden) {
+        target.removeAttribute('hidden');
+        const trigger = document.querySelector(`[data-popup-trigger="${id}"]`);
+        if (trigger) trigger.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    function markAllNotificationsRead() {
+      const badge = document.getElementById('notif-badge');
+      if (badge) badge.setAttribute('hidden', '');
+      document.querySelectorAll('.notif-dot').forEach(dot => dot.classList.add('opacity-30'));
+    }
+
+    function selectPopupLanguage(lang) {
+      try { localStorage.setItem('schemesaathi_lang', lang); } catch (e) {}
+      document.querySelectorAll('.lang-opt-btn').forEach(btn => {
+        const active = btn.getAttribute('data-lang-opt') === lang;
+        const check = btn.querySelector('.lang-check');
+        if (check) check.classList.toggle('hidden', !active);
+        btn.classList.toggle('bg-secondary-container', active);
+        btn.classList.toggle('dark:bg-dark-secondary-container', active);
+        btn.classList.toggle('text-secondary', active);
+        btn.classList.toggle('dark:text-dark-on-secondary-container', active);
+      });
+      closeAllPopups();
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.ss-popup') && !e.target.closest('[data-popup-trigger]')) closeAllPopups();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAllPopups();
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateThemeAria();
+      try {
+        const savedLang = localStorage.getItem('schemesaathi_lang');
+        if (savedLang) selectPopupLanguage(savedLang);
+      } catch (e) {}
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+
+
+</body></html>

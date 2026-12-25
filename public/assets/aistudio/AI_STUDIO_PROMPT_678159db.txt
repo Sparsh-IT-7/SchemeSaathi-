@@ -1,0 +1,73 @@
+# GOOGLE AI STUDIO BUILD MODE — APPLY THE COMBINED SCHEMESAATHI DESIGN TO MY EXISTING PROJECT
+
+I am providing a combined SchemeSaathi HTML design reference (`index.html`) made by combining two government/public-service portal templates. Use it as a visual and UX reference, but integrate it into my EXISTING SchemeSaathi application.
+
+## Non-negotiable rules
+1. Do not create a new separate website or replace the existing application with a static mockup.
+2. Inspect the full existing project before editing. Identify its framework, routes, components, styles, scheme data source, Supabase client, authentication and admin implementation.
+3. Preserve all existing working features, routes, user data and database records.
+4. Do not add Firebase. Do not introduce Supabase if the project already has it; reuse the existing connection.
+5. Do not hardcode fake government URLs or claim unverified schemes are verified.
+
+## Design direction: combine the two references
+Use the best parts of both supplied templates:
+- Government information utility strip with skip-to-content and accessible text-size controls.
+- Clear SchemeSaathi brand/navigation header.
+- Strong hero with scheme search and quick popular category chips.
+- Category-first exploration grid.
+- Guided eligibility finder.
+- Searchable/filterable scheme directory.
+- Clear three-step "Discover → Understand → Visit official source" explanation.
+- About section, FAQs, support area and detailed footer.
+- Responsive layout for mobile, tablet and desktop.
+
+Use a polished navy + teal + warm-neutral design, generous spacing, accessible contrast, readable typography, clear buttons and consistent cards. Keep SchemeSaathi branding. Do not copy the original reference sites' government logos, names, addresses, text or unrelated assets.
+
+## Scheme data integration
+Bind the UI to the existing live scheme data source instead of using preview records. Preserve original scheme IDs/slugs and existing fields. Search, state filter, category filter, scheme detail pages and eligibility matching must use actual records.
+
+For scheme links, keep these fields distinct:
+- `official_url`: scheme-specific official government information page.
+- `application_url`: direct application/registration portal, only when separately verified.
+- `official_url_status` and `application_url_status`: explicit verification states.
+
+Rules:
+- Never route users to myScheme as a fallback.
+- Never use an unverified URL as an active destination.
+- Never label a PDF guideline or a generic department homepage as a direct application portal.
+- If an application portal is unavailable, show the offline process or a clear unavailable message.
+- Open external destinations safely in a new tab with `noopener noreferrer`.
+
+## Required user features
+- Search by scheme name, keywords and department.
+- Filter by state/UT, Central/State scope and category.
+- Scheme detail view with benefits, eligibility, required documents and application process.
+- Eligibility finder using the existing eligibility data and logic.
+- Save/bookmark schemes using authenticated user storage if available; otherwise do not claim cross-device persistence.
+- Clear empty, loading and error states.
+- Show visible verification status for official information and application links.
+
+## Authentication
+Keep the existing login/signup architecture. If Supabase Auth and email OTP are already integrated, reuse them. Do not create a fake OTP flow or expose SMTP credentials in browser code. Any custom email delivery must run server-side with credentials in secure environment variables. Do not store plain-text passwords or OTPs.
+
+## Admin and Supabase
+Reuse the existing Supabase client and actual schema. Inspect tables and RLS before changing anything. Do not create duplicate tables, delete records or overwrite user data. Admin-only changes must be enforced by server/database authorization and RLS, not only by hiding UI controls.
+
+## Implementation steps
+1. Inspect the provided design reference and existing project.
+2. Map each visual section to existing pages/components/routes.
+3. Implement the combined design using reusable components and the project's current framework.
+4. Connect every section to existing real data and routes.
+5. Retain all current functionality.
+6. Check accessibility, responsive layout and keyboard navigation.
+7. Test search, filters, category links, eligibility finder, scheme details, bookmarks, auth and verified URL behaviour.
+8. Fix any regressions before completion.
+
+## Deliverables
+- Modify the existing application files, not just produce a static screenshot.
+- List the files changed.
+- Report tests actually run and their results.
+- Identify any manual Supabase/SMTP configuration still required.
+- Clearly distinguish working integration from visual-only placeholders.
+
+Final goal: SchemeSaathi should look like a polished, modern citizen-services portal while remaining the user's existing working project. Preserve the real project architecture and data. Do not claim completion for anything that has not been implemented and tested.

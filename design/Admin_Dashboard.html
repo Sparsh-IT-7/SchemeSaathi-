@@ -1,0 +1,499 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — SchemeSaathi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d10bc358cec6ed40===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#123B65',
+        'on-primary-navy': '#FFFFFF',
+        'government-blue': '#1769AA',
+        'on-government-blue': '#FFFFFF',
+        'saffron': '#F59A23',
+        'on-saffron': '#123B65',
+        'white': '#FFFFFF',
+        'light-background': '#F4F7FA',
+        'dark-text': '#263445',
+        'success-green': '#21865B',
+        'on-success-green': '#FFFFFF',
+        'border-grey': '#DCE3EA',
+        'primary': '#123B65',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E4FF',
+        'on-primary-container': '#001C38',
+        'secondary': '#1769AA',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E9F1FF',
+        'on-secondary-container': '#001D36',
+        'accent': '#F59A23',
+        'on-accent': '#123B65',
+        'accent-container': '#FFEEE0',
+        'on-accent-container': '#2C1700',
+        'surface': '#FFFFFF',
+        'on-surface': '#263445',
+        'surface-subtle': '#F4F7FA',
+        'surface-container': '#EDF1FA',
+        'on-surface-muted': '#515F72',
+        'outline': '#DCE3EA',
+        'outline-strong': '#B9C8DD',
+        'success': '#21865B',
+        'on-success': '#FFFFFF',
+        'success-container': '#BFFFD9',
+        'on-success-container': '#002112',
+        'warning': '#895100',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDCBC',
+        'on-warning-container': '#2C1700',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'dark-primary': '#1D4E89',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#172A46',
+        'dark-on-primary-container': '#BFDBFE',
+        'dark-secondary': '#1E64A8',
+        'dark-on-secondary': '#FFFFFF',
+        'dark-secondary-text': '#60A5FA',
+        'dark-secondary-container': '#172554',
+        'dark-on-secondary-container': '#DBEAFE',
+        'dark-accent': '#F59A23',
+        'dark-on-accent': '#0F172A',
+        'dark-accent-container': '#422006',
+        'dark-on-accent-container': '#FDE68A',
+        'dark-surface': '#0F172A',
+        'dark-on-surface': '#E2E8F0',
+        'dark-surface-subtle': '#0B1120',
+        'dark-surface-container': '#1E293B',
+        'dark-on-surface-muted': '#94A3B8',
+        'dark-outline': '#293548',
+        'dark-outline-strong': '#3E4E68',
+        'dark-success': '#15803D',
+        'dark-on-success': '#FFFFFF',
+        'dark-success-text': '#34D399',
+        'dark-success-container': '#064E3B',
+        'dark-on-success-container': '#A7F3D0',
+        'dark-warning': '#D97706',
+        'dark-on-warning': '#2A2A2A',
+        'dark-warning-container': '#451A03',
+        'dark-on-warning-container': '#FDE68A',
+        'dark-error': '#DC2626',
+        'dark-on-error': '#FFFFFF',
+        'dark-error-container': '#450A0A',
+        'dark-on-error-container': '#FECACA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    (function() {
+      try {
+        if (localStorage.getItem('schemesaathi_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', 'Noto Sans Devanagari', sans-serif; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-surface-subtle dark:bg-dark-surface-subtle text-on-surface dark:text-dark-on-surface flex flex-col transition-colors duration-state-change">
+
+  <!-- Admin Header -->
+  <header class="bg-primary dark:bg-dark-surface-container text-on-primary dark:text-dark-on-surface border-b-4 border-accent sticky top-0 z-40 transition-colors duration-state-change">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-3 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded bg-secondary dark:bg-dark-secondary text-on-secondary inline-flex items-center justify-center font-headline text-title-md">SS</span>
+        <div>
+          <p class="font-headline text-title-lg text-on-primary dark:text-dark-on-surface">SchemeSaathi Admin Console</p>
+          <p class="text-label-sm text-primary-container dark:text-dark-on-surface-muted">Scheme Registry &amp; Verification Management</p>
+        </div>
+      </div>
+      <div id="header-actions-bar" class="flex items-center gap-1.5 shrink-0 relative">
+        <button type="button" data-popup-trigger="popup-notifications" onclick="togglePopup(&#39;popup-notifications&#39;, event)" aria-label="Admin notifications" aria-expanded="false" aria-controls="popup-notifications" title="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded border border-secondary dark:border-dark-outline bg-secondary/30 dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="bell" class="w-4 h-4" aria-hidden="true"></i>
+          <span id="notif-badge" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-accent text-on-accent font-label text-[10px] leading-none inline-flex items-center justify-center">2</span>
+        </button>
+        <button type="button" data-popup-trigger="popup-settings" onclick="togglePopup(&#39;popup-settings&#39;, event)" aria-label="Display settings" aria-expanded="false" aria-controls="popup-settings" title="Settings" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-secondary dark:border-dark-outline bg-secondary/30 dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="settings" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <button type="button" data-popup-trigger="popup-help" onclick="togglePopup(&#39;popup-help&#39;, event)" aria-label="Admin help" aria-expanded="false" aria-controls="popup-help" title="Help" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-secondary dark:border-dark-outline bg-secondary/30 dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="help-circle" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="theme-toggle-btn" onclick="toggleThemeWithFeedback(event)" aria-label="Switch to Dark Mode" title="Toggle Dark / Light Mode" class="inline-flex items-center justify-center w-9 h-9 rounded border border-secondary dark:border-dark-outline bg-secondary/30 dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden" aria-hidden="true"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block text-accent" aria-hidden="true"></i>
+        </button>
+        <button type="button" data-popup-trigger="popup-profile" onclick="togglePopup(&#39;popup-profile&#39;, event)" aria-label="Admin profile" aria-expanded="false" aria-controls="popup-profile" title="Admin Profile" class="inline-flex items-center justify-center w-9 h-9 rounded border border-secondary dark:border-dark-outline bg-secondary/30 dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <i data-lucide="user" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+        <a href="../homepage/SchemeSaathiHomepage.html" class="hidden md:inline-flex px-3 py-1.5 rounded border border-secondary dark:border-dark-outline-strong bg-primary dark:bg-dark-surface text-on-primary dark:text-dark-on-surface hover:bg-secondary dark:hover:bg-dark-primary-container font-label text-label-md">View Citizen Portal</a>
+
+        <!-- Admin Popups -->
+        <div id="popup-notifications" role="dialog" aria-label="Admin Notifications" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 z-50 bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Registry Alerts</span><button type="button" onclick="markAllNotificationsRead()" class="font-label text-label-sm text-secondary dark:text-dark-secondary-text hover:underline cursor-pointer">Mark all read</button></div>
+          <div class="flex flex-col gap-2">
+            <a href="#manage-schemes" onclick="closeAllPopups()" class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary flex items-start gap-2.5"><span class="notif-dot w-2 h-2 rounded-full bg-accent mt-1.5 shrink-0"></span><div class="flex flex-col gap-0.5 min-w-0"><span class="font-label text-label-md text-primary dark:text-dark-on-surface">PM Vishwakarma Yojana</span><span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Awaiting official source verification</span></div></a>
+            <a href="#analytics" onclick="closeAllPopups()" class="p-2.5 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline hover:border-secondary flex items-start gap-2.5"><span class="notif-dot w-2 h-2 rounded-full bg-accent mt-1.5 shrink-0"></span><div class="flex flex-col gap-0.5 min-w-0"><span class="font-label text-label-md text-primary dark:text-dark-on-surface">14 Pending Reviews</span><span class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">State scheme rules updated this week</span></div></a>
+          </div>
+        </div>
+        <div id="popup-settings" role="dialog" aria-label="Display Settings" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72 z-50 bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Console Preferences</span><button type="button" onclick="closeAllPopups()" aria-label="Close" class="text-on-surface-muted dark:text-dark-on-surface-muted"><i data-lucide="x" class="w-4 h-4"></i></button></div>
+          <div class="flex items-center justify-between"><span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Theme Mode</span><div class="inline-flex rounded border border-outline dark:border-dark-outline overflow-hidden"><button type="button" onclick="setThemeMode(&#39;light&#39;)" class="px-2.5 py-1 text-label-sm font-label bg-secondary-container dark:bg-dark-surface text-secondary dark:text-dark-on-surface-muted cursor-pointer">Light</button><button type="button" onclick="setThemeMode(&#39;dark&#39;)" class="px-2.5 py-1 text-label-sm font-label bg-surface dark:bg-dark-secondary text-on-surface-muted dark:text-on-secondary cursor-pointer">Dark</button></div></div>
+          <div class="flex items-center justify-between"><span class="font-label text-label-md text-on-surface dark:text-dark-on-surface">Text Size</span><div class="inline-flex items-center gap-1"><button type="button" onclick="adjustFontSize(-1)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface cursor-pointer">A-</button><button type="button" onclick="adjustFontSize(0)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface cursor-pointer">A</button><button type="button" onclick="adjustFontSize(1)" class="px-2 py-1 rounded border border-outline dark:border-dark-outline text-label-sm font-label text-primary dark:text-dark-on-surface cursor-pointer">A+</button></div></div>
+        </div>
+        <div id="popup-help" role="dialog" aria-label="Admin Help" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 z-50 bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between pb-2 border-b border-outline dark:border-dark-outline"><span class="font-title text-title-sm text-primary dark:text-dark-on-surface">Verification Guidelines</span><button type="button" onclick="closeAllPopups()" aria-label="Close" class="text-on-surface-muted dark:text-dark-on-surface-muted"><i data-lucide="x" class="w-4 h-4"></i></button></div>
+          <p class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted">Verify every new scheme against an official <code class="font-mono text-primary dark:text-dark-secondary-text">.gov.in</code> or <code class="font-mono text-primary dark:text-dark-secondary-text">.nic.in</code> gazette notification before marking it Active.</p>
+          <a href="../homepage/SchemeSaathiHomepage.html" class="px-2.5 py-2 rounded bg-surface-subtle dark:bg-dark-surface-container border border-outline dark:border-dark-outline text-body-sm text-secondary dark:text-dark-secondary-text font-label hover:underline">Open Citizen Portal</a>
+        </div>
+        <div id="popup-profile" role="dialog" aria-label="Admin Profile" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72 z-50 bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline dark:border-dark-outline rounded-md shadow-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-3 pb-2.5 border-b border-outline dark:border-dark-outline"><span class="w-10 h-10 rounded-full bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container inline-flex items-center justify-center font-headline text-title-md shrink-0">AD</span><div class="min-w-0"><p class="font-title text-title-sm text-primary dark:text-dark-on-surface truncate">Registry Admin</p><p class="text-body-sm text-on-surface-muted dark:text-dark-on-surface-muted truncate">SchemeSaathi Operations</p></div></div>
+          <div class="flex flex-col gap-1"><a href="../citizen-dashboard/CitizenDashboard.html" class="px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">Citizen Dashboard</a><a href="../homepage/SchemeSaathiHomepage.html" class="px-2.5 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-body-sm text-on-surface dark:text-dark-on-surface">Citizen Portal Home</a></div>
+          <div class="pt-2 border-t border-outline dark:border-dark-outline flex gap-2"><a href="../auth/Authentication.html" class="flex-1 text-center py-1.5 rounded bg-primary dark:bg-dark-primary text-on-primary font-label text-label-md">Sign Out</a></div>
+        </div>
+        <div id="popup-theme-toast" role="status" hidden class="ss-popup fixed inset-x-3 top-20 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-64 z-50 bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline dark:border-dark-outline rounded-md shadow-lg px-3 py-2.5 flex items-center justify-between gap-2"><span id="theme-toast-text" class="font-label text-label-md text-primary dark:text-dark-on-surface">Switched to Dark Mode</span><button type="button" onclick="togglePopup(&#39;popup-settings&#39;, event)" class="font-label text-label-sm text-secondary dark:text-dark-secondary-text hover:underline cursor-pointer">Settings</button></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+    <!-- Admin Sidebar -->
+    <aside class="lg:col-span-3 bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-md shadow-sm flex flex-col gap-1">
+      <a href="#admin-overview" class="flex items-center gap-2.5 px-3 py-2 rounded bg-secondary-container dark:bg-dark-secondary-container text-secondary dark:text-dark-on-secondary-container font-label text-label-lg">
+        <i data-lucide="layout-dashboard" class="w-4 h-4" aria-hidden="true"></i><span>Dashboard</span>
+      </a>
+      <a href="#manage-schemes" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">
+        <i data-lucide="folder-kanban" class="w-4 h-4" aria-hidden="true"></i><span>Manage Schemes</span>
+      </a>
+      <button type="button" onclick="toggleAddModal()" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg text-left cursor-pointer">
+        <i data-lucide="plus-circle" class="w-4 h-4" aria-hidden="true"></i><span>Add New Scheme</span>
+      </button>
+      <a href="#manage-schemes" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">
+        <i data-lucide="scale" class="w-4 h-4" aria-hidden="true"></i><span>Eligibility Rules</span>
+      </a>
+      <a href="#analytics" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">
+        <i data-lucide="shield-check" class="w-4 h-4" aria-hidden="true"></i><span>Data Verification</span>
+      </a>
+      <a href="#analytics" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-surface-subtle dark:hover:bg-dark-surface-container text-on-surface dark:text-dark-on-surface font-label text-label-lg">
+        <i data-lucide="bar-chart-3" class="w-4 h-4" aria-hidden="true"></i><span>Analytics</span>
+      </a>
+    </aside>
+
+    <!-- Admin Main Content -->
+    <main id="admin-overview" class="lg:col-span-9 flex flex-col gap-gutter-lg">
+
+      <!-- 5 Admin Stats -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-sm">
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-md shadow-sm">
+          <p class="text-label-md text-on-surface-muted dark:text-dark-on-surface-muted">Total Schemes</p>
+          <p id="stat-total" class="font-headline text-headline-md text-primary dark:text-dark-on-surface tabular-nums mt-1">142</p>
+        </div>
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-md shadow-sm">
+          <p class="text-label-md text-on-surface-muted dark:text-dark-on-surface-muted">Active Schemes</p>
+          <p id="stat-active" class="font-headline text-headline-md text-success dark:text-dark-success-text tabular-nums mt-1">128</p>
+        </div>
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-md shadow-sm">
+          <p class="text-label-md text-on-surface-muted dark:text-dark-on-surface-muted">Pending Verify</p>
+          <p class="font-headline text-headline-md text-warning dark:text-dark-accent tabular-nums mt-1">14</p>
+        </div>
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-md shadow-sm">
+          <p class="text-label-md text-on-surface-muted dark:text-dark-on-surface-muted">Total Users</p>
+          <p class="font-headline text-headline-md text-secondary dark:text-dark-secondary-text tabular-nums mt-1">4,820</p>
+        </div>
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-md shadow-sm col-span-2 sm:col-span-1">
+          <p class="text-label-md text-on-surface-muted dark:text-dark-on-surface-muted">Recommendations</p>
+          <p class="font-headline text-headline-md text-primary dark:text-dark-on-surface tabular-nums mt-1">18.4K</p>
+        </div>
+      </div>
+
+      <!-- Charts Row -->
+      <section id="analytics" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-sm text-primary dark:text-dark-on-surface">Schemes by Category</h2>
+          <div class="flex flex-col gap-2.5 pt-2 text-on-surface dark:text-dark-on-surface">
+            <div>
+              <div class="flex justify-between text-label-md mb-1"><span>Education &amp; Scholarships</span><span class="tabular-nums">42</span></div>
+              <div class="h-2.5 rounded-full bg-surface-container dark:bg-dark-surface-container"><div class="h-full rounded-full bg-secondary dark:bg-dark-secondary" style="width: 80%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-label-md mb-1"><span>Agriculture &amp; Farmers</span><span class="tabular-nums">35</span></div>
+              <div class="h-2.5 rounded-full bg-surface-container dark:bg-dark-surface-container"><div class="h-full rounded-full bg-success dark:bg-dark-success" style="width: 66%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-label-md mb-1"><span>Women &amp; Child Welfare</span><span class="tabular-nums">28</span></div>
+              <div class="h-2.5 rounded-full bg-surface-container dark:bg-dark-surface-container"><div class="h-full rounded-full bg-accent dark:bg-dark-accent" style="width: 52%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-label-md mb-1"><span>Healthcare &amp; Senior Citizens</span><span class="tabular-nums">37</span></div>
+              <div class="h-2.5 rounded-full bg-surface-container dark:bg-dark-surface-container"><div class="h-full rounded-full bg-primary dark:bg-dark-secondary-text" style="width: 70%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-sm text-primary dark:text-dark-on-surface">Weekly Recommendation Activity</h2>
+          <div class="flex items-end justify-between gap-2 h-36 pt-4 border-b border-outline dark:border-dark-outline">
+            <div class="flex-1 flex flex-col items-center gap-1"><div class="w-full bg-secondary dark:bg-dark-secondary rounded-t" style="height: 55%"></div><span class="text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">Mon</span></div>
+            <div class="flex-1 flex flex-col items-center gap-1"><div class="w-full bg-secondary dark:bg-dark-secondary rounded-t" style="height: 72%"></div><span class="text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">Tue</span></div>
+            <div class="flex-1 flex flex-col items-center gap-1"><div class="w-full bg-secondary dark:bg-dark-secondary rounded-t" style="height: 64%"></div><span class="text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">Wed</span></div>
+            <div class="flex-1 flex flex-col items-center gap-1"><div class="w-full bg-secondary dark:bg-dark-secondary rounded-t" style="height: 88%"></div><span class="text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">Thu</span></div>
+            <div class="flex-1 flex flex-col items-center gap-1"><div class="w-full bg-primary dark:bg-dark-secondary-text rounded-t" style="height: 95%"></div><span class="text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">Fri</span></div>
+            <div class="flex-1 flex flex-col items-center gap-1"><div class="w-full bg-accent dark:bg-dark-accent rounded-t" style="height: 78%"></div><span class="text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">Sat</span></div>
+            <div class="flex-1 flex flex-col items-center gap-1"><div class="w-full bg-secondary dark:bg-dark-secondary rounded-t" style="height: 60%"></div><span class="text-label-sm text-on-surface-muted dark:text-dark-on-surface-muted">Sun</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Manage Schemes Table -->
+      <section id="manage-schemes" class="bg-surface dark:bg-dark-surface border border-outline dark:border-dark-outline rounded-md shadow-sm overflow-hidden">
+        <div class="p-gutter-md border-b border-outline dark:border-dark-outline flex flex-wrap items-center justify-between gap-2">
+          <h2 class="font-headline text-headline-sm text-primary dark:text-dark-on-surface">Manage Government Schemes</h2>
+          <button type="button" onclick="toggleAddModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded bg-secondary dark:bg-dark-secondary text-on-secondary hover:bg-primary dark:hover:bg-dark-primary font-label text-label-md cursor-pointer">
+            <i data-lucide="plus" class="w-4 h-4" aria-hidden="true"></i>
+            <span>Add Scheme</span>
+          </button>
+        </div>
+
+        <!-- Inline Add Scheme Panel -->
+        <form id="add-scheme-form" hidden onsubmit="addScheme(event)" class="p-gutter-md bg-surface-subtle dark:bg-dark-surface-container border-b border-outline dark:border-dark-outline grid grid-cols-1 sm:grid-cols-4 gap-gutter-sm">
+          <input id="new-name" type="text" required placeholder="Scheme Name" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <input id="new-cat" type="text" required placeholder="Category" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <input id="new-src" type="url" required placeholder="https://official.gov.in" class="rounded border border-outline-strong dark:border-dark-outline-strong bg-surface dark:bg-dark-surface px-3 py-2 text-body-sm text-on-surface dark:text-dark-on-surface placeholder:text-on-surface-muted dark:placeholder:text-dark-on-surface-muted focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <button type="submit" class="px-3 py-2 rounded bg-success dark:bg-dark-success text-on-success font-label text-label-md cursor-pointer">Save Scheme</button>
+        </form>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-subtle dark:bg-dark-surface-container border-b border-outline dark:border-dark-outline text-label-md font-label text-on-surface-muted dark:text-dark-on-surface-muted">
+              <tr>
+                <th class="p-3">Scheme Name</th>
+                <th class="p-3">Category</th>
+                <th class="p-3">Verification</th>
+                <th class="p-3">Last Verified</th>
+                <th class="p-3">Status</th>
+                <th class="p-3 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="admin-table-body" class="divide-y divide-outline dark:divide-dark-outline text-body-sm">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer id="footer" class="bg-primary dark:bg-dark-surface text-on-primary dark:text-dark-on-surface border-t-4 border-accent mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-md text-body-sm text-primary-container dark:text-dark-on-surface-muted">
+      SchemeSaathi Admin Console • Independent informational platform prototype.
+    </div>
+  </footer>
+
+  <script>
+    const ADMIN_SCHEMES = [
+      { id: 1, name: 'PM-KISAN Samman Nidhi', cat: 'Agriculture', verified: 'Verified', date: '15 Dec 2026', active: true },
+      { id: 2, name: 'Post-Matric Scholarship', cat: 'Education', verified: 'Verified', date: '12 Dec 2026', active: true },
+      { id: 3, name: 'Mukhyamantri Majhi Ladki Bahin', cat: 'Women Welfare', verified: 'Verified', date: '18 Dec 2026', active: true },
+      { id: 4, name: 'PM Vishwakarma Yojana', cat: 'Employment', verified: 'Pending', date: '02 Dec 2026', active: false }
+    ];
+
+    function toggleAddModal() {
+      const f = document.getElementById('add-scheme-form');
+      if (f.hasAttribute('hidden')) f.removeAttribute('hidden');
+      else f.setAttribute('hidden', '');
+    }
+
+    function addScheme(e) {
+      e.preventDefault();
+      const name = document.getElementById('new-name').value.trim();
+      const cat = document.getElementById('new-cat').value.trim();
+      if (!name || !cat) return;
+      ADMIN_SCHEMES.unshift({ id: Date.now(), name, cat, verified: 'Pending', date: '23 Dec 2026', active: true });
+      document.getElementById('add-scheme-form').reset();
+      document.getElementById('add-scheme-form').setAttribute('hidden', '');
+      renderAdminTable();
+    }
+
+    function toggleActive(id) {
+      const item = ADMIN_SCHEMES.find(s => s.id === id);
+      if (item) item.active = !item.active;
+      renderAdminTable();
+    }
+
+    function deleteScheme(id) {
+      const idx = ADMIN_SCHEMES.findIndex(s => s.id === id);
+      if (idx !== -1) ADMIN_SCHEMES.splice(idx, 1);
+      renderAdminTable();
+    }
+
+    function renderAdminTable() {
+      document.getElementById('admin-table-body').innerHTML = ADMIN_SCHEMES.map(s => `
+        <tr class="hover:bg-surface-subtle dark:hover:bg-dark-surface-container/60">
+          <td class="p-3 font-label text-primary dark:text-dark-on-surface">${s.name}</td>
+          <td class="p-3 text-on-surface-muted dark:text-dark-on-surface-muted">${s.cat}</td>
+          <td class="p-3">
+            <span class="px-2.5 py-0.5 rounded-full font-label text-label-sm ${s.verified === 'Verified' ? 'bg-success-container dark:bg-dark-success-container text-on-success-container dark:text-dark-on-success-container' : 'bg-warning-container dark:bg-dark-warning-container text-on-warning-container dark:text-dark-on-warning-container'}">${s.verified}</span>
+          </td>
+          <td class="p-3 tabular-nums text-on-surface-muted dark:text-dark-on-surface-muted">${s.date}</td>
+          <td class="p-3">
+            <span class="px-2.5 py-0.5 rounded-full font-label text-label-sm ${s.active ? 'bg-secondary-container dark:bg-dark-secondary-container text-on-secondary-container dark:text-dark-on-secondary-container' : 'bg-surface-container dark:bg-dark-surface-container text-on-surface-muted dark:text-dark-on-surface-muted'}">${s.active ? 'Active' : 'Inactive'}</span>
+          </td>
+          <td class="p-3 text-right space-x-2">
+            <button type="button" onclick="toggleActive(${s.id})" class="text-secondary dark:text-dark-secondary-text hover:underline font-label text-label-sm cursor-pointer">${s.active ? 'Deactivate' : 'Activate'}</button>
+            <button type="button" onclick="deleteScheme(${s.id})" class="text-error dark:text-dark-on-error-container hover:underline font-label text-label-sm cursor-pointer">Delete</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function updateThemeAria() {
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const isDark = document.documentElement.classList.contains('dark');
+      btn.setAttribute('aria-label', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+    }
+
+    function adjustFontSize(delta) {
+      const root = document.documentElement;
+      const cur = parseFloat(root.style.fontSize) || 100;
+      root.style.fontSize = (delta === 0 ? 100 : Math.min(120, Math.max(85, cur + delta * 10))) + '%';
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('schemesaathi_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      updateThemeAria();
+      return isDark;
+    }
+
+    let themeToastTimer;
+    function toggleThemeWithFeedback(e) {
+      if (e) e.stopPropagation();
+      const isDark = toggleTheme();
+      closeAllPopups();
+      const toast = document.getElementById('popup-theme-toast');
+      const textEl = document.getElementById('theme-toast-text');
+      if (toast && textEl) {
+        textEl.textContent = isDark ? 'Switched to Dark Mode' : 'Switched to Light Mode';
+        toast.removeAttribute('hidden');
+        clearTimeout(themeToastTimer);
+        themeToastTimer = setTimeout(() => toast.setAttribute('hidden', ''), 2500);
+      }
+    }
+
+    function setThemeMode(mode) {
+      const isDark = mode === 'dark';
+      document.documentElement.classList.toggle('dark', isDark);
+      try { localStorage.setItem('schemesaathi_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      updateThemeAria();
+    }
+
+    function closeAllPopups() {
+      document.querySelectorAll('.ss-popup').forEach(el => el.setAttribute('hidden', ''));
+      document.querySelectorAll('[data-popup-trigger]').forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+    }
+
+    function togglePopup(id, e) {
+      if (e) e.stopPropagation();
+      const target = document.getElementById(id);
+      if (!target) return;
+      const wasHidden = target.hasAttribute('hidden');
+      closeAllPopups();
+      if (wasHidden) {
+        target.removeAttribute('hidden');
+        const trigger = document.querySelector(`[data-popup-trigger="${id}"]`);
+        if (trigger) trigger.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    function markAllNotificationsRead() {
+      const badge = document.getElementById('notif-badge');
+      if (badge) badge.setAttribute('hidden', '');
+      document.querySelectorAll('.notif-dot').forEach(dot => dot.classList.add('opacity-30'));
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.ss-popup') && !e.target.closest('[data-popup-trigger]')) closeAllPopups();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAllPopups();
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateThemeAria();
+      renderAdminTable();
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+
+
+</body></html>

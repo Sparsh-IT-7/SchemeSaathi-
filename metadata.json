@@ -1,0 +1,6 @@
+{
+  "name": "SchemeSaathi",
+  "description": "AI-powered government scheme discovery platform helping Indian citizens find eligible benefits, check criteria, prepare documents, and navigate official applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
